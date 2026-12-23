@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>SKK Analytics</title>
+  </head>
+  <body>
+    <!-- Lu par Netlify à chaque publication pour déclarer le formulaire de contact.
+         Les noms des champs doivent rester identiques à ceux de src/components/ContactForm.jsx. -->
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="subject" value="Nouveau message depuis skk-analytics.com (%{submissionId})" />
+      <input type="text" name="nom" />
+      <input type="email" name="email" />
+      <input type="text" name="organisation" />
+      <input type="tel" name="telephone" />
+      <input type="text" name="besoin" />
+      <textarea name="message"></textarea>
+      <input type="text" name="langue" />
+      <input type="text" name="bot-field" />
+    </form>
+  </body>
+</html>

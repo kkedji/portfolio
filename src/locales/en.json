@@ -326,6 +326,45 @@
     "status_upcoming": "Upcoming",
     "empty": "No events to display"
   },
+  "contact": {
+    "title1": "Let's talk about",
+    "title2": "your project",
+    "desc": "Describe your needs in a few lines to book a consultation with SKK Analytics.",
+    "form_title": "Your message",
+    "optional": "(optional)",
+    "fields": {
+      "nom": "Full name",
+      "email": "Email",
+      "organisation": "Organisation",
+      "telephone": "Phone",
+      "besoin": "Your need",
+      "message": "Message"
+    },
+    "needs_placeholder": "Choose a topic",
+    "needs": {
+      "automatisation": "Process automation",
+      "bi": "Business Intelligence and dashboards",
+      "application": "Custom web or mobile application",
+      "donnees": "Data structuring and analysis",
+      "diagnostic": "Digital transformation assessment",
+      "autre": "Something else"
+    },
+    "errors": {
+      "nom": "Enter your name.",
+      "email": "Enter your email address.",
+      "email_format": "This email address looks incomplete. Example: name@domain.com",
+      "message": "Write your message."
+    },
+    "send": "Send message",
+    "sending": "Sending…",
+    "failed": "Your message could not be sent. Try again, or",
+    "failed_link": "send it by email",
+    "sent_title": "Message sent",
+    "sent_desc": "Thank you. We will reply to the email address you provided.",
+    "again": "Write another message",
+    "direct_title": "Contact us directly",
+    "address": "Address"
+  },
   "notFound": {
     "badge": "Error 404",
     "title": "Page not found",

@@ -1,9 +1,9 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Check, ArrowRight } from 'lucide-react';
 import { Reveal } from '../ui/Reveal';
 import { SmartImage } from '../ui/SmartImage';
-import { LINKEDIN_URL } from '../../lib/links';
 
 export const AssessmentOffer = () => {
   const { t } = useTranslation();
@@ -37,15 +37,13 @@ export const AssessmentOffer = () => {
           ))}
         </ul>
 
-        <a
-          href={LINKEDIN_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          to="/contact"
           className="group mt-10 inline-flex min-h-[3.25rem] items-center gap-3 rounded-full bg-blue-600 px-8 font-bold text-white transition-colors hover:bg-blue-700"
         >
           {t('home.final_cta_btn')}
           <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-        </a>
+        </Link>
       </Reveal>
     </section>
   );

@@ -8,7 +8,6 @@ import { CtaPanel } from '../components/ui/CtaPanel';
 import { PositioningSection } from '../components/home/PositioningSection';
 import { HowItWorks } from '../components/home/HowItWorks';
 import { AssessmentOffer } from '../components/home/AssessmentOffer';
-import { LINKEDIN_URL } from '../lib/links';
 
 // "+30 % optimisation des revenus (analyse financière)" -> chiffre, libellé, précision
 const splitMetric = (metric) => {
@@ -31,15 +30,13 @@ const Home = () => {
         description={t('home.intro_subtitle')}
       >
         <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
-          <a
-            href={LINKEDIN_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/contact"
             className="group inline-flex min-h-[3.25rem] w-full max-w-xs items-center justify-center gap-2 whitespace-nowrap rounded-full bg-white px-6 sm:px-8 font-bold text-primary transition-colors hover:bg-blue-50 sm:w-auto"
           >
             {t('home.cta_book')}
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-          </a>
+          </Link>
           <Link
             to="/realisations"
             className="inline-flex min-h-[3.25rem] w-full max-w-xs items-center justify-center rounded-full border border-white/30 bg-[#1a2b4b] px-8 font-bold text-white transition-colors hover:bg-primary sm:w-auto"
