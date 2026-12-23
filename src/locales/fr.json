@@ -326,6 +326,45 @@
     "status_upcoming": "À venir",
     "empty": "Aucun événement à afficher"
   },
+  "contact": {
+    "title1": "Parlons de",
+    "title2": "votre projet",
+    "desc": "Décrivez votre besoin en quelques lignes pour réserver une consultation avec SKK Analytics.",
+    "form_title": "Votre message",
+    "optional": "(facultatif)",
+    "fields": {
+      "nom": "Nom complet",
+      "email": "E-mail",
+      "organisation": "Organisation",
+      "telephone": "Téléphone",
+      "besoin": "Votre besoin",
+      "message": "Message"
+    },
+    "needs_placeholder": "Choisir un sujet",
+    "needs": {
+      "automatisation": "Automatisation de processus",
+      "bi": "Business Intelligence et tableaux de bord",
+      "application": "Application web ou mobile sur mesure",
+      "donnees": "Structuration et analyse de données",
+      "diagnostic": "Diagnostic de transformation digitale",
+      "autre": "Autre demande"
+    },
+    "errors": {
+      "nom": "Indiquez votre nom.",
+      "email": "Indiquez votre adresse e-mail.",
+      "email_format": "Cette adresse e-mail semble incomplète. Exemple : nom@domaine.com",
+      "message": "Écrivez votre message."
+    },
+    "send": "Envoyer le message",
+    "sending": "Envoi en cours…",
+    "failed": "Le message n'a pas pu être envoyé. Réessayez, ou",
+    "failed_link": "envoyez-le par e-mail",
+    "sent_title": "Message envoyé",
+    "sent_desc": "Merci. Nous vous répondrons à l'adresse e-mail indiquée.",
+    "again": "Écrire un autre message",
+    "direct_title": "Nous contacter directement",
+    "address": "Adresse"
+  },
   "notFound": {
     "badge": "Erreur 404",
     "title": "Page introuvable",
