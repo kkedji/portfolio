@@ -1,7 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { MoveRight } from 'lucide-react';
 import { cn } from '../../lib/utils';
-import { LINKEDIN_URL } from '../../lib/links';
 import { Reveal } from './Reveal';
 
 const tones = {
@@ -37,15 +37,13 @@ export function CtaPanel({ title, description, button, tone = 'blue' }) {
           {description && (
             <p className={cn('mx-auto mt-5 max-w-2xl text-pretty text-lg leading-relaxed', c.text)}>{description}</p>
           )}
-          <a
-            href={LINKEDIN_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/contact"
             className={cn('group mt-9 inline-flex min-h-[3.25rem] items-center gap-3 rounded-full px-8 py-3 text-base font-bold transition-colors', c.button)}
           >
             {button}
             <MoveRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-          </a>
+          </Link>
         </div>
       </section>
     </Reveal>

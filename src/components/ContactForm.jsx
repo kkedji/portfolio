@@ -24,7 +24,7 @@ const validate = (values) => {
 
 const inputClass = (error) =>
   cn(
-    'block w-full rounded-xl border bg-white px-4 py-3 text-base text-gray-900 transition-colors',
+    'block w-full scroll-mt-32 rounded-xl border bg-white px-4 py-3 text-base text-gray-900 transition-colors',
     'focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/25',
     error ? 'border-red-600' : 'border-gray-400 hover:border-gray-500'
   );
