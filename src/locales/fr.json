@@ -4,7 +4,7 @@
     "solutions": "Nos Solutions",
     "profile": "Notre Expertise",
     "projects": "Nos Projets",
-    "projects_desc": "Explorer les realisations data de SKK Analytics",
+    "projects_desc": "Explorer les réalisations data de SKK Analytics",
     "apps": "Nos Applications",
     "apps_desc": "Découvrez des solutions applicatives interactives",
     "profile_journey": "Notre Parcours",
@@ -17,7 +17,7 @@
   },
   "realisationsPage": {
     "badge": "Réalisations d'Expertise",
-    "title": "Automatisation &",
+    "title": "Automatisation &",
     "title2": "Impact Data",
     "description": "Transformez l'efficacité opérationnelle par des solutions sur mesure.",
     "microfinance_badge": "Automatisation Processus"
@@ -29,29 +29,30 @@
     "projects": "Projets",
     "apps": "Applications",
     "about": "Notre expertise",
-    "allRights": "Tous droits réservés."
+    "allRights": "Tous droits réservés.",
+    "tagline": "Conçu avec passion 💡"
   },
   "home": {
     "welcome": "Bienvenue chez SKK Analytics",
     "intro_title": "Votre partenaire en transformation digitale & solutions data",
     "intro_subtitle": "SKK Analytics accompagne les organisations dans la digitalisation de leurs processus, la valorisation de leurs données et la conception de solutions métier sur mesure.",
     "hero_metrics": {
-      "1": "+30% optimisation des revenus (analyse financière)",
-      "2": "100K$ récupérés (chargebacks & contrôle)",
-      "3": "-50% temps de reporting (automatisation)"
+      "1": "+30 % optimisation des revenus (analyse financière)",
+      "2": "100 K$ récupérés (chargebacks & contrôle)",
+      "3": "-50 % temps de reporting (automatisation)"
     },
     "trust_boost": "",
     "cta_book": "Réserver une consultation",
     "cta_cases": "Voir les études de cas",
     "what_i_do_title": "Nos expertises",
-    "what_i_do_desc": "Nous accompagnons vos équipes avec des solutions concrètes et mesurables :",
+    "what_i_do_desc": "Nous accompagnons vos équipes avec des solutions concrètes et mesurables :",
     "what_i_do_items": {
       "1": "Solutions d'automatisation pour réduire les tâches manuelles et fiabiliser les workflows",
       "2": "Business Intelligence, tableaux de bord et reporting décisionnel",
       "3": "Solutions web et mobiles sur mesure adaptées à vos processus métier",
       "4": "Structuration, analyse et valorisation de vos données"
     },
-    "what_i_do_goal": "Notre objectif : transformer vos processus et vos données en leviers opérationnels pour gagner en efficacité, visibilité et impact.",
+    "what_i_do_goal": "Notre objectif : transformer vos processus et vos données en leviers opérationnels pour gagner en efficacité, visibilité et impact.",
     "offers_title": "3 Offres Claires",
     "how_it_works_title": "Notre méthode de travail",
     "how_it_works_steps": {
@@ -61,7 +62,7 @@
       },
       "2": {
         "title": "Étape 2 - Concevoir",
-        "desc": "Définition de la solution cible : automatisation, dashboard BI ou application sur mesure."
+        "desc": "Définition de la solution cible : automatisation, dashboard BI ou application sur mesure."
       },
       "3": {
         "title": "Étape 3 - Déployer",
@@ -74,7 +75,7 @@
     },
     "assessment_title": "Diagnostic Transformation Digitale",
     "assessment_desc": "Nous identifions les opportunités d'automatisation, de pilotage BI et de digitalisation pour construire une feuille de route pragmatique.",
-    "assessment_receive": "Approche :",
+    "assessment_receive": "Approche :",
     "assessment_items": {
       "1": "Cartographier les processus à automatiser",
       "2": "Identifier les indicateurs clés et les sources de données",
@@ -83,11 +84,11 @@
     },
     "final_cta_text": "Faites de SKK Analytics votre partenaire de transformation digitale.",
     "final_cta_btn": "Parlons de vos besoins",
-    "timelineTitle": "15+ ans d'Expertise",
-    "timelineDesc": "Compétence Hybride Finance + Data + Développement d'Application",
-    "skillsTitle": "Outils & Stack Technique",
+    "timelineTitle": "15+ ans d'expertise",
+    "timelineDesc": "Compétence hybride finance, data et développement d'applications",
+    "skillsTitle": "Outils & Stack Technique",
     "skillsDesc": "Une maîtrise technique au service du business",
-    "ctaTitle": "Prêt à accélérer votre transformation digitale ?",
+    "ctaTitle": "Prêt à accélérer votre transformation digitale ?",
     "ctaDesc": "Découvrez nos projets et applications pour voir comment nous pouvons vous aider à exploiter la puissance de vos données.",
     "ctaBtn1": "Voir les projets",
     "ctaBtn2": "En savoir plus",
@@ -98,19 +99,20 @@
         "desc": "Premières expériences en gestion des crédits. Acquisition des fondamentaux de l'analyse financière et du risque de contrepartie."
       },
       "analyse": {
-        "title": "Expertise Risque & Comités",
+        "title": "Expertise Risque & Comités",
         "category": "Analyse",
         "desc": "Analyse approfondie de portefeuilles de crédits, modélisation financière et gestion des risques de marché. Présentation des dossiers institutionnels en comités de décision globaux."
       },
       "bi": {
-        "title": "Transition Data & BI",
+        "title": "Transition Data & BI",
         "category": "Business Intelligence",
         "desc": "Intégration d'outils analytiques modernes pour l'automatisation des tableaux de bord de gestion. Exploitation de pipelines SQL et création de rapports de solvabilité Power BI."
       },
       "solutions": {
-        "title": "Data Analyst & Developpeur de Solution d'Automatisation",
+        "title": "Data Analyst & Développeur de solutions d'automatisation",
         "category": "Solutions sur Mesure",
-        "desc": "Conception d'applications Web Fullstack (React), automatisation de processus de reporting (Excel/Power BI) et intégration d'IA pour le diagnostic d'entreprise. Accompagnement de PME et institutions dans la digitalisation de leurs outils financiers et la modélisation de KPIs."
+        "desc": "Conception d'applications Web Fullstack (React), automatisation de processus de reporting (Excel/Power BI) et intégration d'IA pour le diagnostic d'entreprise. Accompagnement de PME et institutions dans la digitalisation de leurs outils financiers et la modélisation de KPIs.",
+        "date": "2022 - Aujourd'hui"
       }
     }
   },
@@ -125,13 +127,13 @@
       "title": "Automatisation du Reporting Financier UNHCR",
       "company": "UNHCR",
       "tags": "POWER QUERY / AUTOMATISATION FINANCIÈRE",
-      "problem_label": "Problème :",
+      "problem_label": "Problème :",
       "problem_desc": "Processus manuel lent, multi-sources et multi-devises, avec des risques d'erreurs financières lors de la consolidation.",
-      "solution_label": "Solution :",
+      "solution_label": "Solution :",
       "solution_desc": "Conception d'un système d'automatisation complète via Power Query, centralisant les flux de données fragmentés en un reporting structuré.",
-      "impact_label": "Impact :",
+      "impact_label": "Impact :",
       "impact_points": [
-        "Gain de temps de 50% pour les opérateurs et les finances",
+        "Gain de temps de 50 % pour les opérateurs et les finances",
         "Réduction drastique des erreurs de consolidation",
         "Reporting international synchronisé sur 11 marchés"
       ]
@@ -141,11 +143,11 @@
       "tags": "AUTOMATISATION DES FLUX / WEB APP",
       "title": "Système d'automatisation des flux de crédit",
       "desc": "Transformation d'un processus manuel lent en un workflow web structuré et transparent.",
-      "problem_label": "Problème :",
+      "problem_label": "Problème :",
       "problem_desc": "Processus d'approbation manuel avec de multiples acteurs, des retards et un manque de visibilité.",
-      "solution_label": "Solution :",
+      "solution_label": "Solution :",
       "solution_desc": "Conception d'un système web complet automatisant tout le cycle de vie du crédit avec des approbations basées sur les rôles.",
-      "impact_label": "Impact :",
+      "impact_label": "Impact :",
       "impact_points": {
         "1": "Cycles d'approbation plus rapides",
         "2": "Transparence totale sur les étapes de décision",
@@ -156,7 +158,7 @@
       "1": {
         "company": "Conception Financière",
         "tags": "SYSTÈMES COMPTABLES / SUIVI PROJET",
-        "title": "Conception & Mise en œuvre de systèmes financiers",
+        "title": "Conception & Mise en œuvre de systèmes financiers",
         "desc": "Plan comptable, configuration, suivi bailleurs et systèmes de reporting."
       },
       "2": {
@@ -166,7 +168,7 @@
         "desc": "Approbation de crédit, validation des dépenses et systèmes d'approbation multiniveaux."
       },
       "3": {
-        "company": "Data & Reporting",
+        "company": "Data & Reporting",
         "tags": "DASHBOARDS / POWER BI",
         "title": "Systèmes de données et de reporting",
         "desc": "Tableaux de bord interactifs, rapports automatisés et outils d'aide à la décision."
@@ -174,8 +176,8 @@
     }
   },
   "glassmorphism": {
-    "badge": "Partenaire Digital : Finance + Data + Automatisation",
-    "subtitle": "Transformation Digitale & Solutions Data/IA",
+    "badge": "Partenaire Digital : Finance + Data + Automatisation",
+    "subtitle": "Transformation Digitale & Solutions Data/IA",
     "desc1": "Nous combinons plus de 15 ans d'expérience métier, une expertise financière solide et le développement de solutions sur mesure pour automatiser vos processus business critiques.",
     "highlights": {
       "1": {
@@ -193,20 +195,21 @@
     },
     "approach": "Comprendre le problème → Analyser → Recommander → Impacter",
     "tools_stack": {
-      "powerbi": "Power BI (visualisation & dashboards décisionnels)",
-      "sql": "SQL (extraction & transformation des données)",
-      "python": "Python (analyse & automatisation)",
-      "excel": "Excel avancé (modélisation & reporting)"
+      "powerbi": "Power BI (visualisation & dashboards décisionnels)",
+      "sql": "SQL (extraction & transformation des données)",
+      "python": "Python (analyse & automatisation)",
+      "excel": "Excel avancé (modélisation & reporting)"
     },
     "cardSubtitle": "Finance + Data Strategy",
-    "cardDesc": "Identifier les risques, optimiser les revenus et automatiser le reporting pour un impact business immédiat."
+    "cardDesc": "Identifier les risques, optimiser les revenus et automatiser le reporting pour un impact business immédiat.",
+    "tools_title": "Outils & Stack"
   },
   "projects": {
-    "badge": "Realisations Data",
-    "featured_badge": "Realisations",
-    "featured_sub": "Expertise & Impact",
+    "badge": "Réalisations Data",
+    "featured_badge": "Réalisations",
+    "featured_sub": "Expertise & Impact",
     "title": "Nos Projets",
-    "title2": "Insights & Visualisations",
+    "title2": "Insights & Visualisations",
     "desc": "Découvrez une sélection de nos réalisations en analyse de données et Business Intelligence",
     "stats_powerbi": "Projets Power BI",
     "stats_python": "Analyses Python",
@@ -220,45 +223,45 @@
     "recent_heading": "Projets Récents",
     "category_heading": "Projets",
     "count_text": "projet(s) trouvé(s)",
-    "filter_by": "Filtrer par :",
-    "cta_title": "Vous avez un projet similaire ?",
+    "filter_by": "Filtrer par :",
+    "cta_title": "Vous avez un projet similaire ?",
     "cta_desc": "Nous pouvons vous aider à réaliser vos projets d'analyse de données et de visualisation",
     "btn": "Explorer le dashboard",
     "items": {
       "1": {
-        "title": "Elections Législatives Togo Avril 2024",
-        "desc": "Rapport Power BI conçu à partir de la liste des candidats présentés par tous les partis politiques togolais participants aux élections législatives d'Avril 2024. Permet de visualiser les députés sortants, les candidats par circonscription, avec analyse par genre et parti politique."
+        "title": "Élections législatives au Togo, avril 2024",
+        "desc": "Rapport Power BI conçu à partir de la liste des candidats présentés par tous les partis politiques togolais participant aux élections législatives d'avril 2024. Permet de visualiser les députés sortants et les candidats par circonscription, avec une analyse par genre et parti politique."
       },
       "2": {
-        "title": "Supply Chain Activity Analysis",
-        "desc": "Analyse multi-dimensionnelle d'une entreprise de supply chain à travers les indicateurs de performance de l'industrie : Ventes, Clients, Fournisseurs, Logistique et performance d'entrepôt."
+        "title": "Analyse de l'activité supply chain",
+        "desc": "Analyse multi-dimensionnelle d'une entreprise de supply chain à travers les indicateurs de performance de l'industrie : Ventes, Clients, Fournisseurs, Logistique et performance d'entrepôt."
       },
       "3": {
-        "title": "Indicateurs du developpement du Bénin",
-        "desc": "Analyse de principaux indicateurs de developpement du Bénin sur plusieurs années à l'aide de Power BI. Le rapport couvre des domaines tels que l'économie, la santé, l'éducation et l'infrastructure, fournissant des insights clés pour les décideurs et les parties prenantes."
+        "title": "Indicateurs du développement du Bénin",
+        "desc": "Analyse des principaux indicateurs de développement du Bénin sur plusieurs années à l'aide de Power BI. Le rapport couvre des domaines tels que l'économie, la santé, l'éducation et l'infrastructure, fournissant des insights clés pour les décideurs et les parties prenantes."
       },
       "4": {
-        "title": "Nigeria Agricultural Export Analysis",
+        "title": "Analyse des exportations agricoles du Nigeria",
         "desc": "Analyse de trois années d'exportations agricoles du Nigeria à travers des métriques telles que la valeur d'exportation, les unités vendues, le nombre d'expéditions et les profits. Données segmentées par produits, entreprises, pays de destination et périodes."
       },
       "7": {
-        "title": "Togo's Economic Indicators Analysis",
+        "title": "Analyse des indicateurs économiques du Togo",
         "desc": "Visualisation des indicateurs économiques du Togo sur 60 ans avec des insights clés dans Power BI."
       },
       "8": {
-        "title": "Climate Change in Sub-Saharan Africa",
+        "title": "Changement climatique en Afrique subsaharienne",
         "desc": "Rapport Power BI mettant en évidence les causes et les effets du changement climatique dans les pays d'Afrique subsaharienne."
       },
       "9": {
-        "title": "EDA of Tweets - Popular Hashtags in Togo",
+        "title": "Analyse exploratoire de tweets : hashtags populaires au Togo",
         "desc": "Scraping et analyse des hashtags les plus populaires parmi les utilisateurs Twitter au Togo pour orienter les stratégies de marketing digital et l'optimisation à l'aide de Python dans un Jupyter Notebook."
       },
       "10": {
-        "title": "EDA of World Cup Results Since 1930",
+        "title": "Analyse exploratoire des résultats de la Coupe du Monde depuis 1930",
         "desc": "Analyse exploratoire des résultats des matchs de la Coupe du Monde et visualisation dans Jupyter Notebook en utilisant Python."
       },
       "11": {
-        "title": "EDA of Titanic Passengers Dataset",
+        "title": "Analyse exploratoire des passagers du Titanic",
         "desc": "Découverte d'insights intéressants sur les passagers à bord du Titanic à travers une analyse exploratoire de données dans un Google Colab Notebook."
       },
       "12": {
@@ -270,7 +273,7 @@
         "desc": "Utilisation de diverses fonctions Python pour nettoyer les données d'indicateurs économiques du Togo provenant du databank du Groupe de la Banque mondiale."
       },
       "14": {
-        "title": "Business Insights avec SQL",
+        "title": "Insights business avec SQL",
         "desc": "Utilisation de requêtes SQL pour répondre aux questions commerciales d'un investisseur potentiel dans une entreprise de location de films."
       }
     }
@@ -287,12 +290,12 @@
         "title": "CreditFlow - Plateforme de Gestion de Dossiers de Crédit",
         "desc": "Application web complète de gestion du cycle de vie des demandes de crédit microfinance. Permet la collecte structurée des données clients avec capture photo, l'analyse financière automatisée, l'évaluation des risques par scoring, synthèse et avis d'expert sur le dossier par une vue à 360° par l'IA et la prise de décision collégiale avec signatures électroniques et une traçabilité totale.",
         "f1": "Gestion multi-rôles avec workflow de validation en cascade (Collecteur → Superviseur → Analyste → Directeur → Comité)",
-        "f2": "Capture photo des CNI, de la position GPS,et des informations des cautions",
+        "f2": "Capture photo des CNI, de la position GPS et des informations des cautions",
         "f3": "Système de scoring et pondération des risques avec recommandations automatiques à l'aide de l'IA"
       },
       "2": {
-        "title": "Application De Gestion des Opérations d'une Boutique",
-        "desc": "Application web complète de gestion commerciale pour petites et moyennes boutiques. Cette solution tout-en-un permet aux commerçants de digitaliser et optimiser l'ensemble de leurs opérations : ventes, stocks, clients, fournisseurs, production et finances. Accessible depuis n'importe quel appareil avec synchronisation en temps réel.",
+        "title": "Application de Gestion des Opérations d'une Boutique",
+        "desc": "Application web complète de gestion commerciale pour petites et moyennes boutiques. Cette solution tout-en-un permet aux commerçants de digitaliser et optimiser l'ensemble de leurs opérations : ventes, stocks, clients, fournisseurs, production et finances. Accessible depuis n'importe quel appareil avec synchronisation en temps réel.",
         "f1": "Gestion des produits avec ajout, modification et suppression",
         "f2": "Suivi des ventes et des performances des produits",
         "f3": "Tableau de bord avec statistiques et graphiques"
@@ -305,12 +308,37 @@
         "f3": "Génération de rapports financiers professionnels imprimables (PDF)"
       }
     },
-    "custom_cta_title": "Vous avez un projet d'application ?",
-    "custom_cta_desc": "Nous pouvons vous aider à développer des applications personnalisées pour répondre à vos besoins spécifiques en analyse de données, automatisation et pilotage métier."
+    "custom_cta_title": "Vous avez un projet d'application ?",
+    "custom_cta_desc": "Nous pouvons vous aider à développer des applications personnalisées pour répondre à vos besoins spécifiques en analyse de données, automatisation et pilotage métier.",
+    "badge": "Applications",
+    "title2": "Solutions automatisées",
+    "tech_label": "Technologies",
+    "play": "Lire la démo vidéo"
   },
   "profile": {
     "title": "Notre Expertise",
-    "hero_title1": "Partenaire transformation digitale &",
+    "hero_title1": "Partenaire transformation digitale &",
     "hero_title2": "Automatisation, BI et solutions sur mesure"
+  },
+  "timeline": {
+    "status_completed": "Complété",
+    "status_current": "En cours",
+    "status_upcoming": "À venir",
+    "empty": "Aucun événement à afficher"
+  },
+  "notFound": {
+    "badge": "Erreur 404",
+    "title": "Page introuvable",
+    "desc": "Cette page n'existe pas ou a été déplacée.",
+    "btn": "Retour à l'accueil"
+  },
+  "a11y": {
+    "menu": "Ouvrir ou fermer le menu",
+    "language": "Passer le site en anglais",
+    "skip": "Aller au contenu"
+  },
+  "meta": {
+    "desc": "SKK Analytics - Votre partenaire en transformation digitale, automatisation, Business Intelligence et solutions sur mesure.",
+    "home": "Partenaire Transformation Digitale"
   }
 }

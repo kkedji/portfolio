@@ -1,8 +1,18 @@
+@import '@fontsource-variable/plus-jakarta-sans';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer utilities {
+  /* Quadrillage discret, façon papier de graphique */
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+    background-size: 48px 48px;
+    background-position: center top;
+  }
   @keyframes float {
     0%, 100% {
       transform: translateY(0px);
@@ -70,7 +80,14 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground min-h-screen relative overflow-x-hidden;
+    @apply bg-background text-foreground min-h-screen relative overflow-x-clip font-sans antialiased;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-blue-400;
+  }
+  ::selection {
+    @apply bg-blue-600 text-white;
   }
 }
 

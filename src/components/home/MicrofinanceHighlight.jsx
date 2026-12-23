@@ -1,90 +1,53 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { motion } from 'framer-motion';
-import { Layout, CheckCircle2, Zap } from 'lucide-react';
-import { cn } from '../../lib/utils';
+import { CheckCircle2, Workflow } from 'lucide-react';
+import { Reveal } from '../ui/Reveal';
+import { SmartImage } from '../ui/SmartImage';
 
-export const MicrofinanceHighlight = ({ lightMode = false }) => {
+export const MicrofinanceHighlight = () => {
   const { t } = useTranslation();
+  const points = Object.values(t('casestudies.featured.impact_points', { returnObjects: true }));
 
   return (
-    <section className={cn("py-24 bg-transparent relative z-10", !lightMode && "border-b border-white/5")}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="relative lg:order-2"
-          >
-            <div className={cn(
-              "aspect-video rounded-3xl overflow-hidden shadow-2xl border transition-all duration-500",
-              lightMode ? "border-gray-100" : "border-white/10"
-            )}>
-              <img 
-                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop" 
-                alt="Microfinance System" 
-                className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-              />
-            </div>
-            {/* Soft Glow */}
-            <div className="absolute inset-0 bg-blue-500/10 blur-3xl -z-10 rounded-full scale-75" />
-          </motion.div>
+    <section className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <Reveal>
+        <p className="mb-4 flex items-center gap-2.5 font-bold text-blue-600">
+          <Workflow className="h-5 w-5" aria-hidden="true" />
+          {t('realisationsPage.microfinance_badge')}
+        </p>
+        <h2 className="text-balance text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
+          {t('casestudies.featured.title')}
+        </h2>
 
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="lg:order-1"
-          >
-             <div className="flex items-center gap-3 mb-6 text-blue-600 font-bold tracking-widest uppercase text-sm">
-              <Layout size={22} className="float-animation" />
-              {t('realisationsPage.microfinance_badge')}
-            </div>
-            <h2 className={cn("text-3xl lg:text-5xl font-bold mb-8 leading-tight", lightMode ? "text-gray-900" : "text-white gradient-text")}>
-              {t('casestudies.featured.title')}
-            </h2>
-            
-            <div className="space-y-6">
-              <div className={cn(
-                "p-6 rounded-2xl border transition-all duration-500",
-                lightMode ? "bg-gray-50 border-gray-100" : "glass-card border-white/10"
-              )}>
-                <span className="text-sm font-bold text-blue-600 uppercase tracking-wider block mb-2">{t('casestudies.featured.problem_label')}</span>
-                <p className={cn("text-lg font-light leading-relaxed", lightMode ? "text-gray-700" : "text-white/80")}>
-                  {t('casestudies.featured.problem_desc')}
-                </p>
-              </div>
-
-              <div className={cn(
-                "p-6 rounded-2xl border transition-all duration-500",
-                lightMode ? "bg-emerald-50/30 border-emerald-100/50" : "bg-emerald-500/5 border-emerald-500/10"
-              )}>
-                <span className="text-sm font-bold text-emerald-600 uppercase tracking-wider block mb-2">{t('casestudies.featured.solution_label')}</span>
-                <p className={cn("text-lg font-light leading-relaxed", lightMode ? "text-gray-700" : "text-white/80")}>
-                  {t('casestudies.featured.solution_desc')}
-                </p>
-              </div>
-
-              <div className="pt-4">
-                <span className="text-sm font-bold text-blue-600 uppercase tracking-wider block mb-4">{t('casestudies.featured.impact_label')}</span>
-                <div className="grid sm:grid-cols-1 gap-3">
-                  {Object.values(t('casestudies.featured.impact_points', { returnObjects: true })).map((point, idx) => (
-                    <div key={idx} className="flex items-start gap-3">
-                      <CheckCircle2 size={18} className="text-emerald-500 mt-1 shrink-0" />
-                      <span className={cn("text-base font-light", lightMode ? "text-gray-600" : "text-slate-300")}>{point}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </motion.div>
-
+        <div className="mt-8 space-y-4">
+          <div className="rounded-3xl bg-gray-100 p-6">
+            <h3 className="font-bold text-blue-700">{t('casestudies.featured.problem_label')}</h3>
+            <p className="mt-1.5 text-pretty text-lg leading-relaxed text-gray-700">{t('casestudies.featured.problem_desc')}</p>
+          </div>
+          <div className="rounded-3xl bg-emerald-50 p-6">
+            <h3 className="font-bold text-emerald-700">{t('casestudies.featured.solution_label')}</h3>
+            <p className="mt-1.5 text-pretty text-lg leading-relaxed text-gray-700">{t('casestudies.featured.solution_desc')}</p>
+          </div>
         </div>
-      </div>
+
+        <h3 className="mt-8 font-bold text-blue-700">{t('casestudies.featured.impact_label')}</h3>
+        <ul className="mt-3 space-y-3">
+          {points.map((point) => (
+            <li key={point} className="flex items-start gap-3 text-lg text-gray-700">
+              <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald-600" aria-hidden="true" />
+              {point}
+            </li>
+          ))}
+        </ul>
+      </Reveal>
+
+      <Reveal delay={0.1} className="overflow-hidden rounded-[2rem]">
+        <SmartImage
+          src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&auto=format&fit=crop"
+          alt={t('casestudies.featured.title')}
+          className="aspect-[4/3] w-full object-cover lg:aspect-[4/5]"
+        />
+      </Reveal>
     </section>
   );
 };

@@ -29,11 +29,12 @@
     "projects": "Projects",
     "apps": "Applications",
     "about": "Expertise",
-    "allRights": "All rights reserved."
+    "allRights": "All rights reserved.",
+    "tagline": "Made with passion 💡"
   },
   "home": {
     "welcome": "Welcome to SKK Analytics",
-    "intro_title": "Your digital transformation partner & data solutions",
+    "intro_title": "Your partner for digital transformation & data solutions",
     "intro_subtitle": "SKK Analytics helps organizations digitalize processes, unlock the value of their data, and build custom business solutions.",
     "hero_metrics": {
       "1": "+30% revenue optimization (financial analysis)",
@@ -83,8 +84,8 @@
     },
     "final_cta_text": "Make SKK Analytics your digital transformation partner.",
     "final_cta_btn": "Let's discuss your needs",
-    "timelineTitle": "15+ Years of Expertise",
-    "timelineDesc": "Hybrid Finance + Data + App Development Competence",
+    "timelineTitle": "15+ years of expertise",
+    "timelineDesc": "Hybrid expertise in finance, data and application development",
     "skillsTitle": "Tools & Technical Stack",
     "skillsDesc": "Technical mastery at the service of business",
     "ctaTitle": "Ready to accelerate your digital transformation?",
@@ -110,7 +111,8 @@
       "solutions": {
         "title": "Data Analyst & Automation Solution Developer",
         "category": "Custom Solutions",
-        "desc": "Built Fullstack Web Apps with React, Automated manual reporting processes with advanced Excel/Power Bi, and integrated AI for business diagnostics. Supporting SMEs, associations, and institutions in adding value to their data, modeling KPIs, and completely digitalizing their financial tools."
+        "desc": "Built full-stack web apps with React, automated manual reporting processes with advanced Excel and Power BI, and integrated AI for business diagnostics. Supporting SMEs, associations, and institutions in adding value to their data, modeling KPIs, and fully digitalizing their financial tools.",
+        "date": "2022 - Present"
       }
     }
   },
@@ -199,14 +201,15 @@
       "excel": "Advanced Excel (modeling & reporting)"
     },
     "cardSubtitle": "Finance + Data Strategy",
-    "cardDesc": "Identify risks, optimize revenue, and automate reporting for immediate business impact."
+    "cardDesc": "Identify risks, optimize revenue, and automate reporting for immediate business impact.",
+    "tools_title": "Tools & Stack"
   },
   "projects": {
     "badge": "Data Achievements",
     "featured_badge": "Achievements",
     "featured_sub": "Expertise & Impact",
     "title": "Our Projects",
-    "title2": "Insights & Visualisations",
+    "title2": "Insights & Visualizations",
     "desc": "Discover a selection of our achievements in data analysis and Business Intelligence",
     "stats_powerbi": "Power BI Projects",
     "stats_python": "Python Analyses",
@@ -263,7 +266,7 @@
       },
       "12": {
         "title": "Data Cleaning with SQL",
-        "desc": "Using various SQL queries to cleanNashville Housing data from Kaggle."
+        "desc": "Using various SQL queries to clean Nashville Housing data from Kaggle."
       },
       "13": {
         "title": "Data Cleaning with Python",
@@ -306,11 +309,36 @@
       }
     },
     "custom_cta_title": "Have an application project?",
-    "custom_cta_desc": "We can help you develop custom applications to meet your specific data analysis, automation, and business management needs."
+    "custom_cta_desc": "We can help you develop custom applications to meet your specific data analysis, automation, and business management needs.",
+    "badge": "Applications",
+    "title2": "Automated Solutions",
+    "tech_label": "Technologies",
+    "play": "Play the video demo"
   },
   "profile": {
     "title": "Our Expertise",
     "hero_title1": "Digital Transformation Partner &",
     "hero_title2": "Automation, BI & Custom Solutions"
+  },
+  "timeline": {
+    "status_completed": "Completed",
+    "status_current": "Ongoing",
+    "status_upcoming": "Upcoming",
+    "empty": "No events to display"
+  },
+  "notFound": {
+    "badge": "Error 404",
+    "title": "Page not found",
+    "desc": "This page does not exist or has been moved.",
+    "btn": "Back to home"
+  },
+  "a11y": {
+    "menu": "Open or close the menu",
+    "language": "Switch the site to French",
+    "skip": "Skip to content"
+  },
+  "meta": {
+    "desc": "SKK Analytics - Your partner for digital transformation, automation, Business Intelligence and custom solutions.",
+    "home": "Digital Transformation Partner"
   }
 }

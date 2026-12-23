@@ -2,12 +2,7 @@
 
 ## 🎯 Ce que j'ai fait pour vous
 
-J'ai créé le dossier `public/images/projects/` et ajouté des images SVG temporaires pour :
-- ⚽ FIFA World Cup History → `fifa.svg`
-- 🌍 Climate Change → `climate.svg`  
-- 🚢 Titanic Dataset → `titanic.svg`
-
-**Ces images sont temporaires** - Remplacez-les par des captures d'écran de vos vrais projets !
+Les images des projets sont dans `public/images/projects/`, au format WebP (plus léger que JPG ou PNG). Pour en changer une, suivez les étapes ci-dessous. Les formats `.jpg` et `.png` fonctionnent aussi.
 
 ## 📋 Étape par Étape : Ajouter Vos Propres Images
 
@@ -56,10 +51,10 @@ Utilisez des noms **clairs et en minuscules sans espaces** :
 ```
 ✅ BON :
 fifa-worldcup.jpg
-climate-africa.jpg
-togo-elections.jpg
-supply-chain.jpg
-titanic-eda.jpg
+climate-africa.webp
+togo-elections.webp
+supply-chain.webp
+titanic-eda.webp
 
 ❌ MAUVAIS :
 Image 1.jpg
@@ -76,13 +71,13 @@ Mon Rapport.jpg
 ```
 public/
   images/
-    profile.jpg              ← Votre photo
+    profile.webp              ← Votre photo
     projects/
       fifa-worldcup.jpg      ← Image FIFA
-      climate-africa.jpg     ← Image Climate
-      togo-elections.jpg     ← Image Elections
-      supply-chain.jpg       ← Image Supply Chain
-      titanic-eda.jpg        ← Image Titanic
+      climate-africa.webp     ← Image Climate
+      togo-elections.webp     ← Image Elections
+      supply-chain.webp       ← Image Supply Chain
+      titanic-eda.webp        ← Image Titanic
       ... (autres projets)
 ```
 
@@ -108,35 +103,33 @@ Ouvrez `src/data/projects.js` et modifiez les chemins :
 {
   id: 8,
   title: "Climate Change in Sub-Saharan Africa",
-  image: "/images/projects/climate-africa.jpg", // ← Changez ici
+  image: "/images/projects/climate-africa.webp", // ← Changez ici
   // ... reste
 }
 ```
 
 ## 📝 Liste de Tous Vos Projets à Illustrer
 
-Voici les 14 projets - créez une image pour chacun :
+Voici les 12 projets - créez une image pour chacun :
 
-### Power BI (8 projets)
+### Power BI (6 projets)
 
 | ID | Nom du Projet | Nom de fichier suggéré |
 |----|---------------|------------------------|
-| 1 | Elections Législatives Togo | `togo-elections.jpg` |
-| 2 | Supply Chain Activity | `supply-chain.jpg` |
-| 3 | App Store Games | `app-store-games.jpg` |
-| 4 | Nigeria Agricultural Export | `nigeria-export.jpg` |
-| 5 | Financial Analysis Fitness | `fitness-finance.jpg` |
-| 6 | FIFA World Cup History | `fifa-worldcup.jpg` |
-| 7 | Togo Economic Indicators | `togo-economy.jpg` |
-| 8 | Climate Change Africa | `climate-africa.jpg` |
+| 1 | Elections Législatives Togo | `togo-elections.webp` |
+| 2 | Supply Chain Activity | `supply-chain.webp` |
+| 3 | Indicateurs du Bénin | `benin-indicateurs.webp` |
+| 4 | Nigeria Agricultural Export | `nigeria-export.webp` |
+| 7 | Togo Economic Indicators | `togo-economy.webp` |
+| 8 | Climate Change Africa | `climate-africa.webp` |
 
 ### Python (4 projets)
 
 | ID | Nom du Projet | Nom de fichier suggéré |
 |----|---------------|------------------------|
 | 9 | Twitter Hashtags Togo | `twitter-togo.jpg` |
-| 10 | World Cup EDA | `worldcup-eda.jpg` |
-| 11 | Titanic Dataset | `titanic-eda.jpg` |
+| 10 | World Cup EDA | `worldcup-eda.webp` |
+| 11 | Titanic Dataset | `titanic-eda.webp` |
 | 13 | Python Data Cleaning | `python-cleaning.jpg` |
 
 ### SQL (2 projets)

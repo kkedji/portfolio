@@ -1,166 +1,101 @@
 import React from 'react';
-import {
-  Linkedin,
-  Github,
-  Mail,
-  MapPin,
-  Phone,
-  Twitter,
-} from 'lucide-react';
+import { Linkedin, Github, Mail, MapPin, Phone, Twitter } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-
-const data = {
-  twitterLink: 'https://twitter.com/senameskk',
-  githubLink: 'https://github.com/kkedji',
-  linkedinLink: 'https://www.linkedin.com/in/sename-kudjo-kedji-bb849035/',
-  services: {
-    apps: '/applications',
-    projets: '/projets',
-  },
-  about: {
-    home: '/',
-    profil: '/about',
-  },
-  contact: {
-    email: 'skksean28@gmail.com',
-    phone: '(228) 90151369', 
-    address: 'Lome, Togo',
-  },
-  company: {
-    name: 'SKK Analytics',
-    description:
-      "Votre partenaire en transformation digitale, automatisation, Business Intelligence et solutions sur mesure pour la performance des organisations.",
-  },
-};
+import { LINKEDIN_URL, TWITTER_URL, GITHUB_URL, EMAIL, PHONE_LABEL, PHONE_HREF, ADDRESS } from '../lib/links';
 
 const socialLinks = [
-  { icon: Linkedin, label: 'LinkedIn', href: data.linkedinLink },
-  { icon: Twitter, label: 'Twitter', href: data.twitterLink },
-  { icon: Github, label: 'GitHub', href: data.githubLink },
+  { Icon: Linkedin, label: 'LinkedIn', href: LINKEDIN_URL },
+  { Icon: Twitter, label: 'Twitter', href: TWITTER_URL },
+  { Icon: Github, label: 'GitHub', href: GITHUB_URL },
 ];
 
-const getAboutLinks = (t) => [
-  { text: t('header.profile_about'), href: '/about' },
-  { text: t('header.profile_journey'), href: '/parcours' },
-];
+const linkClass = 'inline-flex min-h-[2.25rem] items-center text-slate-300 transition-colors hover:text-white';
 
-const getServiceLinks = (t) => [
-  { text: t('header.apps'), href: '/applications' },
-  { text: t('header.projects'), href: '/projets' },
-];
-
-const getContactInfo = (data) => [
-  { icon: Mail, text: data.contact.email },
-  { icon: Phone, text: data.contact.phone },
-  { icon: MapPin, text: data.contact.address, isAddress: true },
-];
+function LinkColumn({ title, links }) {
+  return (
+    <div>
+      <h2 className="font-bold text-white">{title}</h2>
+      <ul className="mt-4 space-y-1.5">
+        {links.map(({ text, href }) => (
+          <li key={href}>
+            <Link className={linkClass} to={href}>{text}</Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 export default function Footer() {
   const { t } = useTranslation();
-  const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-secondary/30 dark:bg-secondary/20 mt-16 w-full place-self-end rounded-t-3xl border-t border-border/50 transition-colors duration-500">
-      <div className="mx-auto max-w-7xl px-4 pt-16 pb-6 sm:px-6 lg:px-8 lg:pt-24">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-3">
+
+    <footer className="relative bg-background">
+      <div className="mx-auto max-w-7xl px-5 pb-8 pt-16 sm:px-6 lg:px-8 lg:pt-20">
+        <div className="grid gap-12 lg:grid-cols-3">
           <div>
-            <div className="text-primary flex justify-center sm:justify-start items-center">
-              <img
-                src="/images/logo-skk-analytics.png"
-                alt={data.company.name}
-                className="h-16 w-auto max-w-[240px] object-contain"
-              />
-            </div>
-
-            <p className="text-muted-foreground mt-6 max-w-md text-center leading-relaxed sm:max-w-xs sm:text-left text-sm">
-              {t('footer.desc')}
-            </p>
-
-            <ul className="mt-8 flex justify-center gap-6 sm:justify-start md:gap-8">
-              {socialLinks.map(({ icon: Icon, label, href }) => (
+            <span className="inline-block rounded-2xl bg-white px-5 py-3">
+              <img src="/images/logo-skk-analytics.webp" alt="SKK Analytics" width="480" height="245" className="h-14 w-auto" />
+            </span>
+            <p className="mt-6 max-w-sm text-pretty leading-relaxed text-slate-300">{t('footer.desc')}</p>
+            <ul className="mt-7 flex gap-3">
+              {socialLinks.map(({ Icon, label, href }) => (
                 <li key={label}>
                   <a
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary hover:text-accent transition-colors"
+                    aria-label={label}
+                    className="grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white transition-colors hover:bg-blue-600"
                   >
-                    <span className="sr-only">{label}</span>
-                    <Icon className="size-6" />
+                    <Icon className="h-5 w-5" aria-hidden="true" />
                   </a>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 lg:col-span-2">
-            <div className="text-center sm:text-left">
-              <p className="text-lg font-bold text-foreground">{t('footer.about')}</p>
-              <ul className="mt-8 space-y-4 text-sm font-medium">
-                {getAboutLinks(t).map(({ text, href }) => (
-                  <li key={text}>
-                    <Link
-                      className="text-muted-foreground hover:text-primary transition-colors"
-                      to={href}
-                    >
-                      {text}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="text-center sm:text-left">
-              <p className="text-lg font-bold text-foreground">{t('header.solutions')}</p>
-              <ul className="mt-8 space-y-4 text-sm font-medium">
-                {getServiceLinks(t).map(({ text, href }) => (
-                  <li key={text}>
-                    <Link
-                      className="text-muted-foreground hover:text-primary transition-colors"
-                      to={href}
-                    >
-                      {text}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="text-center sm:text-left">
-              <p className="text-lg font-bold text-foreground">{t('footer.contact')}</p>
-              <ul className="mt-8 space-y-4 text-sm font-medium">
-                {getContactInfo(data).map(({ icon: Icon, text, isAddress }, idx) => (
-                  <li key={idx}>
-                    <div className="flex items-center justify-center gap-2 sm:justify-start">
-                      <Icon className="text-primary size-5 shrink-0" />
-                      {isAddress ? (
-                        <address className="text-muted-foreground -mt-0.5 flex-1 not-italic transition">
-                          {text}
-                        </address>
-                      ) : (
-                        <span className="text-muted-foreground flex-1 transition">
-                          {text}
-                        </span>
-                      )}
-                    </div>
-                  </li>
-                ))}
-              </ul>
+          <div className="grid gap-10 sm:grid-cols-3 lg:col-span-2">
+            <LinkColumn
+              title={t('footer.about')}
+              links={[
+                { text: t('header.profile_about'), href: '/about' },
+                { text: t('header.profile_journey'), href: '/parcours' },
+              ]}
+            />
+            <LinkColumn
+              title={t('header.solutions')}
+              links={[
+                { text: t('header.apps'), href: '/applications' },
+                { text: t('header.projects'), href: '/projets' },
+              ]}
+            />
+            <div>
+              <h2 className="font-bold text-white">{t('footer.contact')}</h2>
+              <address className="mt-4 space-y-1.5 not-italic">
+                <a href={`mailto:${EMAIL}`} className={`${linkClass} gap-2.5`}>
+                  <Mail className="h-5 w-5 shrink-0 text-blue-400" aria-hidden="true" />
+                  {EMAIL}
+                </a>
+                <br />
+                <a href={PHONE_HREF} className={`${linkClass} gap-2.5`}>
+                  <Phone className="h-5 w-5 shrink-0 text-blue-400" aria-hidden="true" />
+                  {PHONE_LABEL}
+                </a>
+                <p className="flex min-h-[2.25rem] items-center gap-2.5 text-slate-300">
+                  <MapPin className="h-5 w-5 shrink-0 text-blue-400" aria-hidden="true" />
+                  {ADDRESS}
+                </p>
+              </address>
             </div>
           </div>
         </div>
 
-        <div className="mt-16 border-t border-border pt-8">
-          <div className="text-center sm:flex sm:justify-between sm:text-left">
-            <p className="text-sm font-medium text-muted-foreground">
-               Conçu avec passion 💡
-            </p>
-
-            <p className="text-muted-foreground font-medium mt-4 text-sm transition sm:order-first sm:mt-0">
-              &copy; {currentYear} {data.company.name}. {t('footer.allRights')}
-            </p>
-          </div>
+        <div className="mt-14 flex flex-col gap-2 border-t border-white/10 pt-7 text-sm text-slate-400 sm:flex-row sm:justify-between">
+          <p>&copy; {new Date().getFullYear()} SKK Analytics. {t('footer.allRights')}</p>
+          <p>{t('footer.tagline')}</p>
         </div>
       </div>
     </footer>

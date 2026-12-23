@@ -2,20 +2,20 @@
 
 ## 📸 Ajouter votre photo de profil
 
-Votre photo `profile.jpg` est déjà dans `public/images/` et configurée correctement !
+Votre photo `profile.webp` est déjà dans `public/images/` et configurée correctement !
 
 Si elle ne s'affiche pas :
 
 ### Vérification locale
 1. Testez avec `npm run dev`
 2. La photo devrait apparaître sur la page "À propos"
-3. Si elle n'apparaît pas, vérifiez que le fichier est bien nommé exactement `profile.jpg` (pas `Profile.jpg` ou autre)
+3. Si elle n'apparaît pas, vérifiez que le fichier est bien nommé exactement `profile.webp` (pas `Profile.webp` ou autre)
 
 ### Format recommandé
 - **Format** : JPG ou PNG
 - **Dimensions** : 400x400 pixels minimum (carré)
 - **Taille** : Moins de 500 KB
-- **Nom** : `profile.jpg`
+- **Nom** : `profile.webp`
 
 ## 🎨 Personnaliser les images des projets
 
@@ -66,7 +66,7 @@ Pour avoir de vraies images de vos projets :
 ```
 public/
   images/
-    profile.jpg              ← Votre photo de profil
+    profile.webp              ← Votre photo de profil
     projects/                ← Créez ce dossier pour vos projets
       fifa-worldcup.jpg
       climate-africa.jpg
@@ -142,7 +142,7 @@ Netlify redéploiera automatiquement avec vos nouvelles images !
 
 **Vérifiez** :
 1. Le nom du fichier correspond exactement (majuscules/minuscules)
-2. Le chemin commence par `/` : `/images/profile.jpg`
+2. Le chemin commence par `/` : `/images/profile.webp`
 3. Le fichier est bien dans `public/images/`
 4. Videz le cache du navigateur (Ctrl + F5)
 

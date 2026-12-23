@@ -4,7 +4,7 @@ export const projectsData = [
     title: "Elections Législatives Togo Avril 2024",
     category: "Power BI",
     description: "Rapport Power BI conçu à partir de la liste des candidats présentés par tous les partis politiques togolais participants aux élections législatives d'Avril 2024. Permet de visualiser les députés sortants, les candidats par circonscription, avec analyse par genre et parti politique.",
-    image: "/images/projects/togo-elections.jpg",
+    image: "/images/projects/togo-elections.webp",
     link: "https://app.fabric.microsoft.com/view?r=eyJrIjoiNWY2NjIwNTMtOTgxNS00NjNkLWE4NTMtY2Y1ZDhhMGU4YzFlIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
     tags: ["Power BI", "Data Visualization", "Political Analysis"]
   },
@@ -13,7 +13,7 @@ export const projectsData = [
     title: "Supply Chain Activity Analysis",
     category: "Power BI",
     description: "Analyse multi-dimensionnelle d'une entreprise de supply chain à travers les indicateurs de performance de l'industrie : Ventes, Clients, Fournisseurs, Logistique et performance d'entrepôt.",
-    image: "/images/projects/supply-chain.jpg",
+    image: "/images/projects/supply-chain.webp",
     link: "https://app.powerbi.com/view?r=eyJrIjoiODZmOWI5NzctYzY4Mi00OGU4LWE4MjctM2U5NmIyOTczZTJiIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
     tags: ["Power BI", "Supply Chain", "KPIs"]
   },
@@ -23,7 +23,7 @@ export const projectsData = [
     title: "Indicateurs du developpement du Bénin",
     category: "Power BI",
     description: "Analyse de principaux indicateurs de developpement du Bénin sur plusieurs années à l'aide de Power BI. Le rapport couvre des domaines tels que l'économie, la santé, l'éducation et l'infrastructure, fournissant des insights clés pour les décideurs et les parties prenantes.",
-    image: "/images/projects/benin-indicateurs.jpg",
+    image: "/images/projects/benin-indicateurs.webp",
     link: "https://app.powerbi.com/view?r=eyJrIjoiOTFhMmIyNTItYmFiMi00ZDM2LWJmNjYtYTNjMTVjYzNiNTgwIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
     tags: ["Power BI", "Economie", "Developpement", "IDH"]
   },
@@ -33,7 +33,7 @@ export const projectsData = [
     title: "Nigeria Agricultural Export Analysis",
     category: "Power BI",
     description: "Analyse de trois années d'exportations agricoles du Nigeria à travers des métriques telles que la valeur d'exportation, les unités vendues, le nombre d'expéditions et les profits. Données segmentées par produits, entreprises, pays de destination et périodes.",
-    image: "/images/projects/nigeria-export.jpg",
+    image: "/images/projects/nigeria-export.webp",
     link: "https://app.powerbi.com/view?r=eyJrIjoiMjRjYmY3OWQtYTRjMS00Y2JlLTk0OWQtZWFlZDU5NDE2YjNhIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
     tags: ["Power BI", "Agriculture", "Export Analysis"]
   },
@@ -43,7 +43,7 @@ export const projectsData = [
     title: "Togo's Economic Indicators Analysis",
     category: "Power BI",
     description: "Visualisation des indicateurs économiques du Togo sur 60 ans avec des insights clés dans Power BI.",
-    image: "/images/projects/togo-economy.jpg",
+    image: "/images/projects/togo-economy.webp",
     link: "https://app.powerbi.com/view?r=eyJrIjoiNmNiY2FkMjAtMWMyMC00YzMzLWJhZjEtMTE4NTY5NTcxZTcxIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
     tags: ["Power BI", "Economic Analysis", "Togo"]
   },
@@ -52,7 +52,7 @@ export const projectsData = [
     title: "Climate Change in Sub-Saharan Africa",
     category: "Power BI",
     description: "Rapport Power BI mettant en évidence les causes et les effets du changement climatique dans les pays d'Afrique subsaharienne.",
-    image: "/images/projects/climate-africa.jpg",
+    image: "/images/projects/climate-africa.webp",
     link: "https://app.powerbi.com/view?r=eyJrIjoiYjE4ZTBjMWUtZTg3MC00NGMzLTgzNWQtYzdjNzMyNDE1ZjNmIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
     tags: ["Power BI", "Climate Change", "Africa"]
   },
@@ -71,7 +71,7 @@ export const projectsData = [
     title: "EDA of World Cup Results Since 1930",
     category: "Python",
     description: "Analyse exploratoire des résultats des matchs de la Coupe du Monde et visualisation dans Jupyter Notebook en utilisant Python.",
-    image: "/images/projects/worldcup-eda.jpg",
+    image: "/images/projects/worldcup-eda.webp",
     link: "https://github.com/kkedji/Portfolio-Projects/blob/main/World%20Cup%20Data%20exploratory%20analysis.ipynb",
     tags: ["Python", "EDA", "Sports"]
   },
@@ -80,7 +80,7 @@ export const projectsData = [
     title: "EDA of Titanic Passengers Dataset",
     category: "Python",
     description: "Découverte d'insights intéressants sur les passagers à bord du Titanic à travers une analyse exploratoire de données dans un Google Colab Notebook.",
-    image: "/images/projects/titanic-eda.jpg",
+    image: "/images/projects/titanic-eda.webp",
     link: "https://colab.research.google.com/drive/1LEVY2wPbMzpLiQH7S9y6GPFK0GPKwpnp",
     tags: ["Python", "EDA", "Historical Data"]
   },

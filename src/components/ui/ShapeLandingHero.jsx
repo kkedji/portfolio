@@ -1,195 +1,93 @@
-import { motion } from "framer-motion";
-import { Circle } from "lucide-react";
-import React from "react";
-import { cn } from "../../lib/utils";
+import React from 'react';
+import { motion } from 'framer-motion';
+import { cn } from '../../lib/utils';
 
-function ElegantShape({
-  className,
-  delay = 0,
-  width = 400,
-  height = 100,
-  rotate = 0,
-  gradient = "from-white/[0.08]",
-}) {
+const LINE = 'M0 285 C140 280 220 245 340 250 S560 280 700 245 S900 215 1000 225 S1160 200 1240 130 S1380 40 1440 20';
+
+/** Courbe de données décorative, en fond du hero. */
+function DataLine() {
   return (
-    <motion.div
-      initial={{
-        opacity: 0,
-        y: -150,
-        rotate: rotate - 15,
-      }}
-      animate={{
-        opacity: 1,
-        y: 0,
-        rotate: rotate,
-      }}
-      transition={{
-        duration: 2.4,
-        delay,
-        ease: [0.23, 0.86, 0.39, 0.96],
-        opacity: { duration: 1.2 },
-      }}
-      className={cn("absolute", className)}
+    <svg
+      viewBox="0 0 1440 300"
+      preserveAspectRatio="none"
+      className="absolute inset-x-0 bottom-0 h-2/3 w-full"
+      aria-hidden="true"
     >
-      <motion.div
-        animate={{
-          y: [0, 15, 0],
-        }}
-        transition={{
-          duration: 12,
-          repeat: Number.POSITIVE_INFINITY,
-          ease: "easeInOut",
-        }}
-        style={{
-          width,
-          height,
-        }}
-        className="relative"
-      >
-        <div
-          className={cn(
-            "absolute inset-0 rounded-full",
-            "bg-gradient-to-r to-transparent",
-            gradient,
-            "backdrop-blur-[2px] border-2 border-white/[0.15]",
-            "shadow-[0_8px_32px_0_rgba(255,255,255,0.1)]",
-            "after:absolute after:inset-0 after:rounded-full",
-            "after:bg-[radial-gradient(circle_at_50%_50%,rgba(255,255,255,0.2),transparent_70%)]"
-          )}
-        />
-      </motion.div>
-    </motion.div>
+      <defs>
+        <linearGradient id="hero-area" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#60a5fa" stopOpacity="0.22" />
+          <stop offset="1" stopColor="#60a5fa" stopOpacity="0" />
+        </linearGradient>
+      </defs>
+      <motion.path
+        d={`${LINE} V300 H0 Z`}
+        fill="url(#hero-area)"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 1.4, delay: 0.8 }}
+      />
+      <motion.path
+        d={LINE}
+        fill="none"
+        stroke="#60a5fa"
+        strokeOpacity="0.45"
+        strokeWidth="1.5"
+        vectorEffect="non-scaling-stroke"
+        initial={{ pathLength: 0 }}
+        animate={{ pathLength: 1 }}
+        transition={{ duration: 2, ease: [0.22, 1, 0.36, 1] }}
+      />
+    </svg>
   );
 }
 
-function ShapeLandingHero({
-  badge = "Design Collective",
-  title1 = "Elevate Your Digital Vision",
-  title2 = "Crafting Exceptional Websites",
-  description = "Crafting exceptional digital experiences through innovative design and cutting-edge technology.",
-  trustText = "",
-  customDescription,
-  title2ClassName,
-  children
-}) {
-  const fadeUpVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: (i) => ({
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 1,
-        delay: 0.5 + i * 0.2,
-        ease: [0.25, 0.4, 0.25, 1],
-      },
-    }),
-  };
+const rise = (i) => ({
+  initial: { opacity: 0, y: 18 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.6, delay: 0.08 * i, ease: [0.22, 1, 0.36, 1] },
+});
 
+export function ShapeLandingHero({ badge, title1, title2, title2ClassName, description, children }) {
   return (
-    <div className="relative py-20 w-full flex items-center justify-center overflow-hidden bg-primary min-h-[500px]">
-      <div className="absolute inset-0 bg-gradient-to-br from-white/[0.05] via-transparent to-black/[0.05] blur-3xl" />
+    <div className="relative flex w-full items-center justify-center overflow-hidden bg-primary pb-28 pt-16 sm:pb-36 sm:pt-24">
+      <div className="absolute inset-0 bg-gradient-to-t from-background via-[#0b1120]/60 to-transparent" aria-hidden="true" />
+      <div className="grid-lines absolute inset-0 [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" aria-hidden="true" />
+      <DataLine />
 
-      <div className="absolute inset-0 overflow-hidden">
-        <ElegantShape
-          delay={0.3}
-          width={600}
-          height={140}
-          rotate={12}
-          gradient="from-primary-400/[0.15]"
-          className="left-[-10%] md:left-[-5%] top-[15%] md:top-[20%]"
-        />
-
-        <ElegantShape
-          delay={0.5}
-          width={500}
-          height={120}
-          rotate={-15}
-          gradient="from-blue-400/[0.15]"
-          className="right-[-5%] md:right-[0%] top-[70%] md:top-[75%]"
-        />
-
-        <ElegantShape
-          delay={0.4}
-          width={300}
-          height={80}
-          rotate={-8}
-          gradient="from-cyan-400/[0.15]"
-          className="left-[5%] md:left-[10%] bottom-[5%] md:bottom-[10%]"
-        />
-      </div>
-
-      <div className="relative z-10 container mx-auto px-4 md:px-6">
-        <div className="max-w-3xl mx-auto text-center">
-          <motion.div
-            custom={0}
-            variants={fadeUpVariants}
-            initial="hidden"
-            animate="visible"
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.05] border border-white/[0.1] mb-8"
+      <div className="relative mx-auto w-full max-w-4xl px-5 text-center sm:px-6">
+        {badge && (
+          <motion.p
+            {...rise(0)}
+            className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-white"
           >
-            <Circle className="h-2 w-2 fill-primary-400/80 text-primary-400/80" />
-            <span className="text-sm text-white/80 tracking-wide">
-              {badge}
+            <span className="h-1.5 w-1.5 rounded-full bg-blue-400" aria-hidden="true" />
+            {badge}
+          </motion.p>
+        )}
+
+        <motion.h1
+          {...rise(1)}
+          className="text-balance text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl"
+        >
+          <span className="block">{title1}</span>
+          {title2 && (
+            <span className={cn('block pb-1', title2ClassName && 'bg-clip-text text-transparent', title2ClassName)}>
+              {title2}
             </span>
-          </motion.div>
-
-          <motion.div
-            custom={1}
-            variants={fadeUpVariants}
-            initial="hidden"
-            animate="visible"
-          >
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 tracking-tight">
-              <span className="bg-clip-text text-transparent bg-gradient-to-b from-white to-white/80">
-                {title1}
-              </span>
-              <br />
-              <span
-                className={cn(
-                  "bg-clip-text text-transparent",
-                  title2ClassName || "bg-gradient-to-r from-white via-white/90 to-white/80"
-                )}
-              >
-                {title2}
-              </span>
-            </h1>
-          </motion.div>
-
-          <div className="relative">
-            {customDescription ? (
-              customDescription
-            ) : (
-              <p className="text-base sm:text-lg md:text-xl text-white/60 mb-8 max-w-2xl mx-auto px-4">
-                {description}
-              </p>
-            )}
-            {trustText && (
-              <div className="flex items-center justify-center gap-2 mb-8 animate-pulse">
-                <div className="h-px w-8 bg-white/20" />
-                <span className="text-sm font-medium text-white/40 uppercase tracking-widest italic text-balance px-4">
-                  {trustText}
-                </span>
-                <div className="h-px w-8 bg-white/20" />
-              </div>
-            )}
-          </div>
-
-          {children && (
-            <motion.div
-              custom={3}
-              variants={fadeUpVariants}
-              initial="hidden"
-              animate="visible"
-            >
-              {children}
-            </motion.div>
           )}
-        </div>
-      </div>
+        </motion.h1>
 
-      <div className="absolute inset-0 bg-gradient-to-t from-background via-primary/20 to-transparent pointer-events-none" />
+        {description && (
+          <motion.p
+            {...rise(2)}
+            className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-slate-200 sm:text-lg"
+          >
+            {description}
+          </motion.p>
+        )}
+
+        {children && <motion.div {...rise(3)}>{children}</motion.div>}
+      </div>
     </div>
   );
 }
-
-export { ShapeLandingHero };

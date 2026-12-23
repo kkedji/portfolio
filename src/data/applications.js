@@ -9,7 +9,7 @@ export const applicationsData = [
       "Système de scoring et pondération des risques avec recommandations automatiques à l'aide de l'IA"
     ],
     videoUrl: "https://www.youtube.com/embed/edwbuN4VqSE", // URL de la vidéo YouTube ou autre
-    thumbnail: "/images/creditflow-thumb.jpg",
+    thumbnail: "/images/creditflow-thumb.webp",
     demoLink: "https://credit.skk-analytics.com",
     siteLabel: "credit.skk-analytics.com",
     githubLink: "#",
@@ -25,7 +25,7 @@ export const applicationsData = [
       "Tableau de bord avec statistiques et graphiques"
     ],
     videoUrl: "https://www.youtube.com/embed/35EAJ_HtsM0", // URL de la vidéo YouTube ou autre
-    thumbnail: "/images/boutique-thumb.jpg",
+    thumbnail: "/images/boutique-thumb.webp",
     demoLink: "https://boutique.skk-analytics.com",
     siteLabel: "boutique.skk-analytics.com",
     githubLink: "#",
@@ -41,7 +41,7 @@ export const applicationsData = [
       "Génération de rapports financiers professionnels imprimables (PDF)"
     ],
     videoUrl: "https://www.youtube.com/embed/3an1o7WwG-U", // URL de la vidéo YouTube ou autre
-    thumbnail: "/images/association-thumb.jpg",
+    thumbnail: "/images/association-thumb.webp",
     demoLink: "https://association.skk-analytics.com",
     siteLabel: "association.skk-analytics.com",
     githubLink: "#",

@@ -40,7 +40,7 @@
 
 ### Dossier src/data/
 - [x] `applications.js` - Données applications (3 exemples)
-- [x] `projects.js` - Données projets (14 projets intégrés !)
+- [x] `projects.js` - Données projets (12 projets)
 - [x] `services.js` - Données services et compétences
 
 ## 🎯 Contenu Vérifié
@@ -62,8 +62,8 @@
 - [x] CTA de contact
 
 ### Page Projets
-- [x] **14 projets intégrés** depuis Google Site
-- [x] 8 projets Power BI avec liens fonctionnels
+- [x] **12 projets intégrés**
+- [x] 6 projets Power BI avec liens fonctionnels
 - [x] 4 projets Python avec liens GitHub/Colab
 - [x] 2 projets SQL avec liens GitHub
 - [x] Filtres par catégorie (Tous, Power BI, Python, SQL)
@@ -137,10 +137,8 @@
 ### Projets Power BI (vérifiés)
 - [x] Elections Législatives Togo
 - [x] Supply Chain Analysis
-- [x] App Store Games
+- [x] Indicateurs du Bénin
 - [x] Nigeria Agricultural Export
-- [x] Financial Analysis Fitness Co.
-- [x] FIFA World Cup History
 - [x] Togo Economic Indicators
 - [x] Climate Change Sub-Saharan Africa
 
@@ -207,9 +205,9 @@
 
 - **Total fichiers créés**: ~20 fichiers
 - **Lignes de code**: ~2000+ lignes
-- **Pages**: 4 pages principales
+- **Pages**: 6 pages, plus une page 404
 - **Composants**: 3 composants réutilisables
-- **Projets intégrés**: 14 projets
+- **Projets intégrés**: 12 projets
 - **Technologies**: React, Vite, Tailwind, React Router
 - **Prêt pour production**: ✅ OUI
 

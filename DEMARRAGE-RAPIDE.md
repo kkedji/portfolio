@@ -138,7 +138,7 @@ colors: {
 ## 🎉 Votre portfolio contient déjà :
 
 ✅ Tous vos projets depuis votre Google Site
-✅ 14 projets (Power BI, Python, SQL)
+✅ 12 projets (Power BI, Python, SQL)
 ✅ Section Applications avec support vidéo
 ✅ Page À propos professionnelle
 ✅ Design responsive et moderne

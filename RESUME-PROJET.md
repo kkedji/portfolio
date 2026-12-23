@@ -4,7 +4,7 @@
 
 Votre site portfolio professionnel avec :
 
-### 📄 Pages créées
+### 📄 Pages créées (6 pages, plus une page 404)
 1. **Page d'accueil** (`/`)
    - Section Hero avec présentation
    - 4 services détaillés (Audit, Reporting, Visualisation, Formations)
@@ -19,9 +19,9 @@ Votre site portfolio professionnel avec :
    - 3 applications exemples (à personnaliser)
 
 3. **Page Projets** (`/projets`)
-   - **14 projets déjà intégrés** depuis votre Google Site !
+   - **12 projets déjà intégrés** depuis votre Google Site !
    - Filtres par catégorie (Tous, Power BI, Python, SQL)
-   - 8 projets Power BI
+   - 6 projets Power BI
    - 4 projets Python
    - 2 projets SQL
    - Liens vers vos rapports et notebooks
@@ -32,6 +32,10 @@ Votre site portfolio professionnel avec :
    - Domaines d'expertise
    - Technologies maîtrisées
    - CTA pour contact LinkedIn
+
+5. **Page Réalisations** (`/realisations`) : études de cas microfinance et UNHCR
+
+6. **Page Parcours** (`/parcours`) : 15+ ans d'expertise
 
 ### 🎨 Design et Fonctionnalités
 - ✅ Navigation responsive avec menu mobile
@@ -44,15 +48,13 @@ Votre site portfolio professionnel avec :
 
 ### 📊 Vos Projets Déjà Intégrés
 
-**Power BI (8 projets)**
+**Power BI (6 projets)**
 1. Elections Législatives Togo Avril 2024
 2. Supply Chain Activity Analysis
-3. App Store Games Analysis
+3. Indicateurs du développement du Bénin
 4. Nigeria Agricultural Export Analysis
-5. Financial Analysis of Fitness Co.
-6. FIFA World Cup History
-7. Togo's Economic Indicators Analysis
-8. Climate Change in Sub-Saharan Africa
+5. Togo's Economic Indicators Analysis
+6. Climate Change in Sub-Saharan Africa
 
 **Python (4 projets)**
 1. EDA of Tweets - Popular Hashtags in Togo
@@ -84,7 +86,7 @@ portfolio-site/
 │   │   └── About.jsx           # À propos
 │   ├── data/
 │   │   ├── applications.js     # Données applications
-│   │   ├── projects.js         # Données projets (14 projets !)
+│   │   ├── projects.js         # Données projets (12 projets !)
 │   │   └── services.js         # Données services
 │   ├── App.jsx                 # Composant principal
 │   ├── main.jsx                # Point d'entrée
@@ -224,7 +226,7 @@ primary: {
 
 ## 🎯 Fonctionnalités Clés
 
-✅ **14 projets déjà intégrés** depuis votre Google Site
+✅ **12 projets déjà intégrés** depuis votre Google Site
 ✅ **Section Applications** avec support vidéo YouTube/Vimeo
 ✅ **Filtres de projets** par catégorie (Power BI, Python, SQL)
 ✅ **Design responsive** - fonctionne sur tous les appareils
@@ -259,7 +261,7 @@ Si vous rencontrez des problèmes :
 ## 🎊 Félicitations !
 
 Vous avez maintenant un site portfolio professionnel moderne qui :
-- Présente vos 14 projets existants
+- Présente vos 12 projets existants
 - Permet d'ajouter vos applications avec vidéos
 - Se déploie automatiquement sur Netlify
 - Est responsive et rapide

@@ -2,7 +2,7 @@
 
 **Fichier à modifier** : `src/data/projects.js`
 
-## Power BI (8 projets)
+## Power BI (6 projets)
 
 ### 1. Elections Législatives Togo Avril 2024
 ```javascript
@@ -11,39 +11,28 @@ link: "https://app.fabric.microsoft.com/view?r=eyJrIjoiNWY2NjIwNTMtOTgxNS00NjNkL
 
 ### 2. Supply Chain Activity Analysis
 ```javascript
-link: "https://app.powerbi.com/view?r=eyJrIjoiNmNjNjFkM2UtMTNlMy00YjJhLWFhNTYtOWY0NGNlNDk2MmQ1IiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9"
+link: "https://app.powerbi.com/view?r=eyJrIjoiODZmOWI5NzctYzY4Mi00OGU4LWE4MjctM2U5NmIyOTczZTJiIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
 ```
 
-### 3. App Store Games Analysis
+### 3. Indicateurs du developpement du Bénin
 ```javascript
-link: "https://app.powerbi.com/view?r=eyJrIjoiMjRjYmY3OWQtYTRjMS00Y2JlLTk0OWQtZWFlZDU5NDE2YjNhIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
+link: "https://app.powerbi.com/view?r=eyJrIjoiOTFhMmIyNTItYmFiMi00ZDM2LWJmNjYtYTNjMTVjYzNiNTgwIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
 ```
 
 ### 4. Nigeria Agricultural Export Analysis
 ```javascript
-link: "https://app.powerbi.com/view?r=eyJrIjoiOGUzZWNlOWUtMTkzOS00ZDAyLWFjZTItODU4MmVhOTUyZDUxIiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9"
-```
-
-### 5. Financial Analysis of Fitness Co.
-```javascript
-link: "https://app.powerbi.com/view?r=eyJrIjoiNGMyODU4ZWMtNzM3OS00MDMwLTkwZWYtODlkM2I3NDZmZTAzIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
-```
-
-### 6. FIFA World Cup History
-```javascript
-link: "https://app.powerbi.com/view?r=eyJrIjoiNmNiY2FkMjAtMWMyMC00YzMzLWJhZjEtMTE4NTY5NTcxZTcxIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
+link: "https://app.powerbi.com/view?r=eyJrIjoiMjRjYmY3OWQtYTRjMS00Y2JlLTk0OWQtZWFlZDU5NDE2YjNhIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
 ```
 
 ### 7. Togo's Economic Indicators Analysis
 ```javascript
-link: "https://app.powerbi.com/view?r=eyJrIjoiYjE4ZTBjMWUtZTg3MC00NGMzLTgzNWQtYzdjNzMyNDE1ZjNmIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
+link: "https://app.powerbi.com/view?r=eyJrIjoiNmNiY2FkMjAtMWMyMC00YzMzLWJhZjEtMTE4NTY5NTcxZTcxIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
 ```
 
 ### 8. Climate Change in Sub-Saharan Africa
 ```javascript
 link: "https://app.powerbi.com/view?r=eyJrIjoiYjE4ZTBjMWUtZTg3MC00NGMzLTgzNWQtYzdjNzMyNDE1ZjNmIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9"
 ```
-**Note** : Ce lien est le même que Togo Economic - À vérifier !
 
 ---
 
@@ -56,14 +45,13 @@ link: "https://github.com/kkedji/Togo-popular-Twitter-hashtags-Analysis/blob/mai
 
 ### 10. EDA of World Cup Results Since 1930
 ```javascript
-link: "https://colab.research.google.com/drive/1LEVY2wPbMzpLiQH7S9y6GPFK0GPKwpnp#scrollTo=fZqh-6sTBV7G"
+link: "https://github.com/kkedji/Portfolio-Projects/blob/main/World%20Cup%20Data%20exploratory%20analysis.ipynb"
 ```
 
 ### 11. EDA of Titanic Passengers Dataset
 ```javascript
 link: "https://colab.research.google.com/drive/1LEVY2wPbMzpLiQH7S9y6GPFK0GPKwpnp"
 ```
-**Note** : Même lien que World Cup - À vérifier !
 
 ### 13. Data Cleaning using Python
 ```javascript
@@ -174,5 +162,5 @@ Vérifiez vos vrais liens sur :
 
 - **Fichier** : `src/data/projects.js`
 - **Ligne à modifier** : `link: "VOTRE_URL_ICI"`
-- **14 projets** au total
+- **12 projets** au total
 - **Testez** avant de pousser sur GitHub

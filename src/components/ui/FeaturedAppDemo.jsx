@@ -1,160 +1,80 @@
-import React, { useState } from "react";
-import { ExternalLink, PlayCircle } from "lucide-react";
-import { Card, CardContent } from "./Card";
-import { useTranslation } from "react-i18next";
+import React, { useState } from 'react';
+import { ExternalLink, Play } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
+import { Reveal } from './Reveal';
+import { SmartImage } from './SmartImage';
 
-import { cn } from "../../lib/utils";
-
-export default function FeaturedAppDemo({ app, lightMode = false }) {
+export default function FeaturedAppDemo({ app }) {
   const { t } = useTranslation();
   const [isPlaying, setIsPlaying] = useState(false);
 
   return (
-    <div className={cn(
-      "w-full py-16 relative border-t transition-colors duration-500 first:border-0 last:border-b-0",
-      lightMode ? "bg-white border-gray-100" : "bg-transparent text-foreground border-white/5"
-    )}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        <header className="text-left mb-12">
-          <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
-            <h2 className={cn(
-              "text-3xl md:text-5xl font-bold tracking-tight",
-              lightMode ? "text-gray-900" : "gradient-text"
-            )}>
-              {app.title}
-            </h2>
-            {app.demoLink && app.demoLink !== "#" && (
-              <a
-                href={app.demoLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={cn(
-                  "inline-flex shrink-0 items-center gap-2 rounded-lg border px-4 py-3 text-sm font-bold transition-colors",
-                  lightMode
-                    ? "border-blue-100 bg-blue-50 text-blue-700 hover:bg-blue-100"
-                    : "border-white/10 bg-white/10 text-white hover:bg-white/20"
-                )}
-              >
-                {app.siteLabel || app.demoLink.replace(/^https?:\/\//, "")}
-                <ExternalLink className="size-4" />
-              </a>
-            )}
-          </div>
-          <p className={cn(
-            "text-lg md:text-xl max-w-4xl font-light mt-4",
-            lightMode ? "text-gray-600" : "text-muted-foreground"
-          )}>
-            {app.description}
-          </p>
+    <article className="py-16 first:pt-0 last:pb-0 sm:py-20">
+      <Reveal>
+        <header className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
+          <h2 className="max-w-3xl text-balance text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{app.title}</h2>
+          <a
+            href={app.demoLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[2.75rem] shrink-0 items-center gap-2 self-start rounded-full bg-blue-50 px-5 text-sm font-bold text-blue-700 transition-colors hover:bg-blue-100"
+          >
+            {app.siteLabel}
+            <ExternalLink className="h-4 w-4" aria-hidden="true" />
+          </a>
         </header>
+        <p className="mt-5 max-w-4xl text-pretty text-lg leading-relaxed text-gray-600">{app.description}</p>
+      </Reveal>
 
-        {/* Templates Grid */}
-        <section className="grid grid-cols-1 lg:grid-cols-3 gap-6 h-full relative z-10">
-          {/* Main video/image card */}
-          <Card className={cn(
-            "lg:col-span-2 p-2 overflow-hidden relative mb-4 lg:mb-0 flex flex-col min-h-[300px] md:min-h-[400px] lg:min-h-[500px] rounded-[2rem] border-0 shadow-xl",
-            lightMode ? "bg-gray-50" : "bg-gray-100"
-          )}>
-            <CardContent className="p-0 relative flex-grow group rounded-3xl overflow-hidden">
-              {isPlaying && app.videoUrl ? (
-                <iframe
-                  className="w-full h-full absolute inset-0 object-cover rounded-3xl"
-                  src={`${app.videoUrl.replace("watch?v=", "embed/")}?autoplay=1`}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                ></iframe>
-              ) : (
-                <>
-                  <img
-                    src={app.thumbnail || "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop"}
-                    alt={app.title}
-                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors" />
-
-                  {/* Play button overlay */}
-                  {app.videoUrl && (
-                    <button
-                      onClick={() => setIsPlaying(true)}
-                      className="absolute inset-0 flex items-center justify-center transition-transform hover:scale-110 z-20"
-                    >
-                      <div className="w-16 h-16 sm:w-20 sm:h-20 bg-blue-600/90 rounded-full flex items-center justify-center text-white shadow-2xl backdrop-blur-sm">
-                        <PlayCircle className="w-10 h-10 sm:w-12 sm:h-12" strokeWidth={1.5} />
-                      </div>
-                    </button>
-                  )}
-                </>
-              )}
-            </CardContent>
-          </Card>
-
-          {/* Feature cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4 h-full">
-            {app.features.map((feature, i) => (
-              <div
-                key={i}
-                className={cn(
-                  "flex flex-col p-6 transition-all border rounded-[2rem]",
-                  lightMode 
-                    ? "bg-gray-50 border-gray-100 hover:bg-white hover:shadow-xl hover:-translate-y-1" 
-                    : "glass-card border-white/10 hover:bg-white/10"
-                )}
-              >
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-sm shrink-0 border border-blue-200">
-                    {i + 1}
-                  </div>
-                  <h3 className={cn(
-                    "text-lg font-bold",
-                    lightMode ? "text-gray-900" : "text-foreground"
-                  )}>
-                    {t('apps.features')}
-                  </h3>
-                </div>
-                <p className={cn(
-                  "text-base font-light leading-relaxed",
-                  lightMode ? "text-gray-600" : "text-muted-foreground"
-                )}>
-                  {feature}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Tech Stack / Integrations */}
-        <section className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 text-sm relative z-10">
-          {app.tags.map((tag, idx) => (
-            <div
-              key={idx}
-              className={cn(
-                "p-4 flex items-center gap-4 transition-all border rounded-2xl",
-                lightMode 
-                  ? "bg-white border-gray-100 hover:shadow-md" 
-                  : "glass-card border-white/10 hover:bg-white/10"
-              )}
+      <Reveal delay={0.08} className="mt-10 grid gap-6 lg:grid-cols-3">
+        <div className="relative aspect-video overflow-hidden rounded-[2rem] border border-gray-200 bg-gray-100 lg:col-span-2 lg:aspect-auto lg:min-h-[27rem]">
+          {isPlaying ? (
+            <iframe
+              className="absolute inset-0 h-full w-full bg-black"
+              src={`${app.videoUrl}?autoplay=1`}
+              title={app.title}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          ) : (
+            <button
+              type="button"
+              onClick={() => setIsPlaying(true)}
+              aria-label={`${t('apps.play')} : ${app.title}`}
+              className="group absolute inset-0 h-full w-full"
             >
-              <div className={cn(
-                "w-12 h-12 shrink-0 rounded-xl border shadow-sm flex items-center justify-center font-bold text-[10px] uppercase text-center p-1 leading-none break-all overflow-hidden",
-                lightMode ? "bg-blue-50 border-blue-100 text-blue-600" : "bg-white/10 border-white/20 text-primary"
-              )}>
-                {tag.substring(0, 3)}
-              </div>
-              <div>
-                <div className={cn(
-                  "font-bold",
-                  lightMode ? "text-gray-900" : "text-foreground"
-                )}>{t('apps.tech_label', 'Tech')}</div>
-                <div className={cn(
-                  "text-xs font-medium",
-                  lightMode ? "text-gray-500" : "text-muted-foreground"
-                )}>{tag}</div>
-              </div>
-            </div>
-          ))}
-        </section>
+              <SmartImage src={app.thumbnail} alt="" className="h-full w-full object-cover" />
+              <span className="absolute bottom-4 right-4 inline-flex min-h-[3rem] min-w-[3rem] items-center justify-center gap-2.5 rounded-full bg-blue-600 sm:pl-4 sm:pr-6 font-bold text-white shadow-lg shadow-blue-900/30 transition-colors group-hover:bg-blue-700 sm:bottom-auto sm:right-6 sm:top-6">
+                <Play className="h-5 w-5 fill-current" aria-hidden="true" />
+                <span className="hidden sm:inline">{t('apps.watch')}</span>
+              </span>
+            </button>
+          )}
+        </div>
+
+        <div className="flex flex-col rounded-[2rem] bg-gray-100 p-7 sm:p-8">
+          <h3 className="text-xl font-bold">{t('apps.features')}</h3>
+          <ol className="mt-2 flex flex-1 flex-col divide-y divide-gray-200">
+            {app.features.map((feature, i) => (
+              <li key={feature} className="flex flex-1 items-center gap-4 py-5 last:pb-0">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-blue-100 text-sm font-bold text-blue-700" aria-hidden="true">
+                  {i + 1}
+                </span>
+                <span className="min-w-0 text-pretty leading-relaxed text-gray-700">{feature}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </Reveal>
+
+      <div className="mt-6 flex flex-wrap items-center gap-2.5">
+        <h3 className="mr-2 text-sm font-bold text-gray-900">{t('apps.tech_label')}</h3>
+        {app.tags.map((tag) => (
+          <span key={tag} className="rounded-full border border-gray-200 px-4 py-1.5 text-sm font-medium text-gray-700">
+            {tag}
+          </span>
+        ))}
       </div>
-    </div>
+    </article>
   );
 }

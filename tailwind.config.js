@@ -6,6 +6,9 @@ export default {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['"Plus Jakarta Sans Variable"', 'system-ui', 'sans-serif'],
+      },
       colors: {
         border: "var(--border)",
         input: "var(--input)",

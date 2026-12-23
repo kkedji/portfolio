@@ -1,9 +1,10 @@
 import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { Link, useLocation } from 'react-router-dom';
-import { Button } from './ui/Button';
+import { useTranslation } from 'react-i18next';
+import { FolderOpen, Briefcase, User, Globe, Map, MoveRight } from 'lucide-react';
 import { cn } from '../lib/utils';
 import { MenuToggleIcon } from './ui/MenuToggleIcon';
-import { createPortal } from 'react-dom';
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -12,312 +13,177 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from './ui/NavigationMenu';
-import {
-  FolderOpen,
-  Briefcase,
-  User,
-  BarChart,
-  Globe,
-  Map,
-  MoveRight
-} from 'lucide-react';
-import { useTranslation } from 'react-i18next';
+
+const itemClass = (active) =>
+  cn(
+    'inline-flex h-10 items-center rounded-full px-4 text-sm font-semibold transition-colors',
+    active ? 'bg-blue-50 text-blue-700' : 'bg-transparent text-gray-700 hover:bg-gray-100 hover:text-gray-900'
+  );
 
 export default function Header() {
   const { t, i18n } = useTranslation();
-  const currentLanguage = i18n.language;
+  const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
-  const scrolled = useScroll(10);
-  const location = useLocation();
+  const scrolled = useScrolled(10);
 
-  const toggleLanguage = () => {
-    const newLang = currentLanguage.startsWith('fr') ? 'en' : 'fr';
-    i18n.changeLanguage(newLang);
-  };
+  const isFrench = !i18n.language.startsWith('en');
+  const solutions = [
+    { title: t('header.projects'), href: '/projets', description: t('header.projects_desc'), Icon: FolderOpen },
+    { title: t('header.apps'), href: '/applications', description: t('header.apps_desc'), Icon: Briefcase },
+  ];
+  const profile = [
+    { title: t('header.profile_about'), href: '/about', description: t('header.profile_about_desc'), Icon: User },
+    { title: t('header.profile_journey'), href: '/parcours', description: t('header.profile_journey_desc'), Icon: Map },
+  ];
+  const isIn = (links) => links.some(({ href }) => href === pathname);
 
+  // Le menu mobile se ferme au changement de page, avec Échap, ou si l'écran s'élargit.
+  useEffect(() => setOpen(false), [pathname]);
   useEffect(() => {
-    if (open) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
+    if (!open) return undefined;
+    const onKey = (e) => e.key === 'Escape' && setOpen(false);
+    const wide = window.matchMedia('(min-width: 768px)');
+    const close = () => setOpen(false);
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    wide.addEventListener('change', close);
     return () => {
       document.body.style.overflow = '';
+      window.removeEventListener('keydown', onKey);
+      wide.removeEventListener('change', close);
     };
   }, [open]);
 
-  // Close menu on route change
-  useEffect(() => {
-    setOpen(false);
-  }, [location.pathname]);
-
   return (
     <header
-      className={cn('sticky top-0 z-50 w-full border-b transition-colors duration-300', {
-        'bg-white/95 supports-[backdrop-filter]:bg-white/80 border-gray-200 backdrop-blur-lg shadow-sm':
-          scrolled,
-        'bg-white border-transparent': !scrolled
-      })}
+      className={cn(
+        'sticky top-0 z-50 w-full border-b bg-white transition-shadow duration-300',
+        scrolled ? 'border-gray-200 shadow-sm' : 'border-transparent'
+      )}
     >
-      <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center gap-8">
-          <Link to="/" className="flex items-center mr-4 group" aria-label="SKK Analytics">
-            <img
-              src="/images/logo-skk-analytics.png"
-              alt="SKK Analytics"
-              className="h-12 w-auto max-w-[190px] object-contain transition-transform group-hover:scale-105"
-            />
-          </Link>
+      <div className="mx-auto flex h-[4.5rem] w-full max-w-7xl items-center justify-between gap-4 px-5 sm:px-6 lg:px-8">
+        <Link to="/" className="shrink-0" aria-label="SKK Analytics">
+          <img src="/images/logo-skk-analytics.webp" alt="" width="480" height="245" className="h-12 w-auto" />
+        </Link>
 
-          <NavigationMenu className="hidden md:flex">
-            <NavigationMenuList className="gap-2">
-              {/* Home */}
+        <NavigationMenu className="hidden md:flex">
+          <NavigationMenuList className="gap-1">
+            <NavigationMenuItem>
               <NavigationMenuLink asChild>
-                <Link to="/" className="hover:bg-primary-50 text-gray-700 hover:text-primary-600 rounded-md py-2 px-4 transition-colors font-semibold text-sm">
-                  {t('header.home')}
-                </Link>
+                <Link to="/" className={itemClass(pathname === '/')}>{t('header.home')}</Link>
               </NavigationMenuLink>
+            </NavigationMenuItem>
+            <Dropdown label={t('header.solutions')} links={solutions} active={isIn(solutions)} />
+            <NavigationMenuItem>
+              <NavigationMenuLink asChild>
+                <Link to="/realisations" className={itemClass(pathname === '/realisations')}>{t('header.realisations')}</Link>
+              </NavigationMenuLink>
+            </NavigationMenuItem>
+            <Dropdown label={t('header.profile')} links={profile} active={isIn(profile)} />
+          </NavigationMenuList>
+        </NavigationMenu>
 
-              {/* Mes Solutions Dropdown */}
-              <NavigationMenuItem>
-                <NavigationMenuTrigger className="bg-transparent text-gray-700 hover:text-primary-600 hover:bg-primary-50 font-semibold px-4">
-                  {t('header.solutions')}
-                </NavigationMenuTrigger>
-                <NavigationMenuContent className="p-2">
-                  <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px] bg-white rounded-xl shadow-xl border border-gray-100">
-                    {getSolutionsLinks(t).map((item, i) => (
-                      <li key={i}>
-                        <ListItem {...item} />
-                      </li>
-                    ))}
-                  </ul>
-                </NavigationMenuContent>
-              </NavigationMenuItem>
-
-              {/* Réalisations */}
-              <NavigationMenuItem>
-                <NavigationMenuLink asChild>
-                  <Link to="/realisations" className="hover:bg-primary-50 text-gray-700 hover:text-primary-600 rounded-md py-2 px-4 transition-colors font-semibold text-sm">
-                    {t('header.realisations')}
-                  </Link>
-                </NavigationMenuLink>
-              </NavigationMenuItem>
-
-              {/* Mon Profil Dropdown */}
-              <NavigationMenuItem>
-                <NavigationMenuTrigger className="bg-transparent text-gray-700 hover:text-primary-600 hover:bg-primary-50 font-semibold px-4">
-                  {t('header.profile')}
-                </NavigationMenuTrigger>
-                <NavigationMenuContent className="p-2">
-                  <ul className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px] bg-white rounded-xl shadow-xl border border-gray-100">
-                    {getProfilLinks(t).map((item, i) => (
-                      <li key={i}>
-                        <ListItem {...item} />
-                      </li>
-                    ))}
-                  </ul>
-                </NavigationMenuContent>
-              </NavigationMenuItem>
-            </NavigationMenuList>
-          </NavigationMenu>
-        </div>
-
-        <div className="hidden items-center gap-3 md:flex">
-          <Button 
-            variant="ghost" 
-            size="sm" 
-            onClick={toggleLanguage}
-            className="flex items-center gap-2 font-bold text-primary"
+        <div className="flex items-center gap-1">
+          <button
+            type="button"
+            onClick={() => i18n.changeLanguage(isFrench ? 'en' : 'fr')}
+            aria-label={t('a11y.language')}
+            className="inline-flex h-11 items-center gap-2 rounded-full px-4 text-sm font-bold text-primary transition-colors hover:bg-gray-100"
           >
-            <Globe className="size-4" />
-            {currentLanguage.startsWith('fr') ? 'EN' : 'FR'}
-          </Button>
-          {/* Removed CTA buttons per user request */}
-        </div>
-
-        <div className="flex items-center gap-2 md:hidden">
-          <Button 
-            variant="ghost" 
-            size="sm" 
-            onClick={toggleLanguage}
-            className="flex items-center gap-2 font-bold text-primary"
-          >
-            <Globe className="size-4" />
-            {currentLanguage.startsWith('fr') ? 'EN' : 'FR'}
-          </Button>
-          <Button
-            size="icon"
-            variant="ghost"
-            onClick={() => setOpen(!open)}
-            className="text-gray-700 hover:bg-gray-100 focus:bg-gray-100"
+            <Globe className="h-4 w-4" aria-hidden="true" />
+            {isFrench ? 'EN' : 'FR'}
+          </button>
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
-            aria-label="Toggle menu"
+            aria-controls="menu-mobile"
+            aria-label={t('a11y.menu')}
+            className="grid h-11 w-11 place-items-center rounded-full text-gray-900 transition-colors hover:bg-gray-100 md:hidden"
           >
-            <MenuToggleIcon open={open} className="size-6 text-gray-900" duration={300} />
-          </Button>
+            <MenuToggleIcon open={open} className="h-6 w-6" duration={300} />
+          </button>
         </div>
-      </nav>
+      </div>
 
-      {/* Mobile Menu */}
-      <MobileMenu open={open} className="flex flex-col justify-between gap-4 overflow-y-auto pt-6 px-6">
-        <NavigationMenu className="max-w-full block">
-          <div className="flex w-full flex-col gap-y-6">
-            <Link to="/" onClick={() => setOpen(false)} className="font-bold text-2xl pb-4 border-b border-gray-100 text-gray-900 tracking-tight">{t('header.home')}</Link>
-            
-            <div>
-              <span className="text-sm font-bold text-gray-400 uppercase tracking-widest mb-3 block">{t('header.solutions')}</span>
-              <div className="grid grid-cols-1 gap-2">
-                {getSolutionsLinks(t).map((link) => (
-                  <ListItem key={link.title} {...link} onClick={() => setOpen(false)} />
-                ))}
-              </div>
-            </div>
-
-            <Link 
-              to="/realisations" 
-              onClick={() => setOpen(false)} 
-              className="font-bold text-lg py-4 border-y border-gray-100 text-gray-900 tracking-tight flex items-center justify-between"
+      {open &&
+        createPortal(
+          <nav id="menu-mobile" className="fixed inset-x-0 bottom-0 top-[4.5rem] z-40 overflow-y-auto bg-white px-5 pb-10 pt-4 text-gray-900 md:hidden">
+            <Link to="/" onClick={() => setOpen(false)} className="flex min-h-[3.5rem] items-center border-b border-gray-200 text-xl font-bold">
+              {t('header.home')}
+            </Link>
+            <MobileGroup label={t('header.solutions')} links={solutions} onNavigate={() => setOpen(false)} />
+            <Link
+              to="/realisations"
+              onClick={() => setOpen(false)}
+              className="flex min-h-[3.5rem] items-center justify-between border-y border-gray-200 text-xl font-bold"
             >
               {t('header.realisations')}
-              <MoveRight className="size-5 text-primary-600" />
+              <MoveRight className="h-5 w-5 text-blue-600" aria-hidden="true" />
             </Link>
-
-            <div>
-              <span className="text-sm font-bold text-gray-400 uppercase tracking-widest mb-3 block mt-2">{t('header.profile')}</span>
-              <div className="grid grid-cols-1 gap-1">
-                {getProfilLinks(t).map((item, i) => (
-                  <Link
-                    key={i}
-                    to={item.href}
-                    onClick={() => setOpen(false)}
-                    className="flex py-3 px-4 hover:bg-primary-50 text-gray-700 hover:text-primary-600 flex-row rounded-lg items-center gap-x-4 transition-colors"
-                  >
-                    <item.icon className="size-6 text-primary-600" />
-                    <div>
-                      <span className="font-bold text-lg block leading-tight">{item.title}</span>
-                      <span className="text-xs text-gray-500 font-medium">{item.description}</span>
-                    </div>
-                  </Link>
-                ))}
-              </div>
-            </div>
-          </div>
-        </NavigationMenu>
-        <div className="flex flex-col gap-3 mt-auto pb-10 pt-6">
-          {/* Removed CTA buttons per user request */}
-        </div>
-      </MobileMenu>
+            <MobileGroup label={t('header.profile')} links={profile} onNavigate={() => setOpen(false)} />
+          </nav>,
+          document.body
+        )}
     </header>
   );
 }
 
-function MobileMenu({ open, children, className, ...props }) {
-  if (!open || typeof window === 'undefined') return null;
-
-  return createPortal(
-    <div
-      id="mobile-menu"
-      className={cn(
-        'bg-white/95 supports-[backdrop-filter]:bg-white/90 backdrop-blur-2xl',
-        'fixed top-16 right-0 bottom-0 left-0 z-40 flex flex-col overflow-hidden border-t border-gray-100 md:hidden'
-      )}
-    >
-      <div
-        className={cn(
-          'animate-in slide-in-from-bottom-5 fade-in-0 duration-300 ease-out',
-          'size-full',
-          className
-        )}
-        {...props}
-      >
-        {children}
-      </div>
-    </div>,
-    document.body
-  );
-}
-
-function ListItem({
-  title,
-  description,
-  icon: Icon,
-  className,
-  href,
-  onClick,
-  ...props
-}) {
+function Dropdown({ label, links, active }) {
   return (
-    <NavigationMenuLink asChild>
-      <Link 
-        to={href} 
-        onClick={onClick}
-        className={cn(
-          'block select-none space-y-1 rounded-xl p-3 leading-none no-underline outline-none transition-colors hover:bg-primary-50 hover:text-primary-600 focus:bg-primary-50 focus:text-primary-600 group w-full', 
-          className
-        )} 
-        {...props}
-      >
-        <div className="flex items-center gap-4">
-          <div className="bg-primary-100/50 flex aspect-square size-12 items-center justify-center rounded-lg group-hover:bg-primary-100 transition-colors shadow-sm shrink-0">
-            <Icon className="text-primary-600 size-6" />
-          </div>
-          <div className="flex flex-col justify-center text-left">
-            <div className="text-base font-bold text-gray-900 group-hover:text-primary-600">{title}</div>
-            <p className="line-clamp-2 text-sm leading-snug text-gray-500 mt-1">
-              {description}
-            </p>
-          </div>
-        </div>
-      </Link>
-    </NavigationMenuLink>
+    <NavigationMenuItem>
+      <NavigationMenuTrigger className={itemClass(active)}>{label}</NavigationMenuTrigger>
+      <NavigationMenuContent>
+        <ul className="grid w-[34rem] grid-cols-2 gap-1 p-2">
+          {links.map((item) => (
+            <li key={item.href}>
+              <NavigationMenuLink asChild>
+                <ItemLink {...item} />
+              </NavigationMenuLink>
+            </li>
+          ))}
+        </ul>
+      </NavigationMenuContent>
+    </NavigationMenuItem>
   );
 }
 
-const getSolutionsLinks = (t) => [
-  {
-    title: t('header.projects'),
-    href: '/projets',
-    description: t('header.projects_desc'),
-    icon: FolderOpen,
-  },
-  {
-    title: t('header.apps'),
-    href: '/applications',
-    description: t('header.apps_desc'),
-    icon: Briefcase,
-  }
-];
+function MobileGroup({ label, links, onNavigate }) {
+  return (
+    <div className="py-5">
+      <p className="mb-2 text-sm font-bold text-gray-500">{label}</p>
+      {links.map((item) => (
+        <ItemLink key={item.href} {...item} onClick={onNavigate} className="-mx-3" />
+      ))}
+    </div>
+  );
+}
 
-const getProfilLinks = (t) => [
-  {
-    title: t('header.profile_about'),
-    href: '/about',
-    description: t('header.profile_about_desc'),
-    icon: User,
-  },
-  {
-    title: t('header.profile_journey'),
-    href: '/parcours',
-    description: t('header.profile_journey_desc'),
-    icon: Map,
-  }
-];
+const ItemLink = React.forwardRef(({ title, description, Icon, href, className, ...props }, ref) => (
+  <Link
+    ref={ref}
+    to={href}
+    className={cn('flex items-center gap-4 rounded-2xl p-3 transition-colors hover:bg-blue-50 focus-visible:bg-blue-50', className)}
+    {...props}
+  >
+    <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-blue-50 text-blue-600">
+      <Icon className="h-6 w-6" strokeWidth={1.75} aria-hidden="true" />
+    </span>
+    <span>
+      <span className="block font-bold text-gray-900">{title}</span>
+      <span className="mt-0.5 block text-sm leading-snug text-gray-600">{description}</span>
+    </span>
+  </Link>
+));
+ItemLink.displayName = 'ItemLink';
 
-function useScroll(threshold) {
+function useScrolled(threshold) {
   const [scrolled, setScrolled] = useState(false);
-
-  const onScroll = React.useCallback(() => {
-    setScrolled(window.scrollY > threshold);
-  }, [threshold]);
-
   useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > threshold);
+    onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
-  }, [onScroll]);
-
-  useEffect(() => {
-    onScroll();
-  }, [onScroll]);
-
+  }, [threshold]);
   return scrolled;
 }
