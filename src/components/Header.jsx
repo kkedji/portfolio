@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { FolderOpen, Briefcase, User, Globe, Map, MoveRight } from 'lucide-react';
+import { FolderOpen, Briefcase, User, Globe, Map, MoveRight, ShieldCheck } from 'lucide-react';
 import { cn } from '../lib/utils';
 import { MenuToggleIcon } from './ui/MenuToggleIcon';
 import {
@@ -34,6 +34,7 @@ export default function Header() {
   const profile = [
     { title: t('header.profile_about'), href: '/about', description: t('header.profile_about_desc'), Icon: User },
     { title: t('header.profile_journey'), href: '/parcours', description: t('header.profile_journey_desc'), Icon: Map },
+    { title: t('header.governance'), href: '/ai-governance', description: t('header.governance_desc'), Icon: ShieldCheck },
   ];
   const isIn = (links) => links.some(({ href }) => href === pathname);
 

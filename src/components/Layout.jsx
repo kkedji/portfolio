@@ -11,6 +11,7 @@ const titleKeys = {
   '/realisations': 'header.realisations',
   '/about': 'header.profile_about',
   '/parcours': 'header.profile_journey',
+  '/ai-governance': 'header.governance',
   '/contact': 'footer.contact',
 };
 

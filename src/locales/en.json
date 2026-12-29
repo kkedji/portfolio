@@ -9,6 +9,8 @@
     "apps_desc": "Discover interactive web application solutions",
     "profile_journey": "Our Journey",
     "profile_journey_desc": "Discover our experience and professional progression",
+    "governance": "AI Governance",
+    "governance_desc": "Follow our specialisation in GRC and AI governance",
     "profile_about": "Our Approach",
     "profile_about_desc": "Learn more about our skills and vision",
     "about": "Our Expertise",
@@ -347,6 +349,7 @@
       "application": "Custom web or mobile application",
       "donnees": "Data structuring and analysis",
       "diagnostic": "Digital transformation assessment",
+      "gouvernance_ia": "AI governance and risk management",
       "autre": "Something else"
     },
     "errors": {
@@ -364,6 +367,50 @@
     "again": "Write another message",
     "direct_title": "Contact us directly",
     "address": "Address"
+  },
+  "governance": {
+    "badge": "GRC and AI governance",
+    "title1": "Use AI,",
+    "title2": "keep its risks under control",
+    "desc": "A specialisation we are developing: bringing the discipline of governance, risk management and compliance (GRC) to artificial intelligence.",
+    "why_title": "From risk analysis to AI governance",
+    "why_1": "Our journey began in banking, with credit analysis and risk management. It continued in data, then in building applications that use AI, such as CreditFlow for assessing credit applications.",
+    "why_2": "When AI plays a part in a decision, you need to know what data it relies on, who oversees it and who answers for it. That is what leads us to AI governance and safety.",
+    "why_goal": "An AI tool deserves the same scrutiny as a credit application: verified data, an assessed risk and a named owner.",
+    "articles_title": "Our articles",
+    "articles_desc": "A series published on LinkedIn as this specialisation develops.",
+    "article_fr": "LinkedIn article, in French",
+    "article_en": "LinkedIn article",
+    "article_read": "Read the article on LinkedIn",
+    "themes_title": "Questions worth asking",
+    "themes_desc": "Four starting points for an organisation that already uses AI or is preparing to.",
+    "themes": {
+      "inventory": {
+        "title": "Where is AI being used?",
+        "desc": "List the tools, what they are used for and by which teams, including those adopted without approval."
+      },
+      "risk": {
+        "title": "What happens if it is wrong?",
+        "desc": "Assess the consequences for customers, teams and the organisation, then set priorities."
+      },
+      "data": {
+        "title": "What data is it given?",
+        "desc": "Check the quality, confidentiality and origin of the data used."
+      },
+      "human": {
+        "title": "Who stays in control?",
+        "desc": "Name an owner, plan for human oversight and keep a record of decisions."
+      }
+    },
+    "frameworks_title": "Reference frameworks",
+    "frameworks": {
+      "nist": "A voluntary US framework built around four functions: govern, map, measure and manage AI risks. Version 2.0, renamed SI RMF, is in draft.",
+      "iso": "An international standard setting out the requirements for an AI management system within an organisation.",
+      "euai": "A European regulation that governs AI systems according to their level of risk."
+    },
+    "cta_title": "Is AI governance on your mind too?",
+    "cta_desc": "Share your questions or experience: they will feed into the next articles.",
+    "cta_btn": "Discuss the topic"
   },
   "notFound": {
     "badge": "Error 404",

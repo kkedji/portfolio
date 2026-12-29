@@ -9,6 +9,8 @@
     "apps_desc": "Découvrez des solutions applicatives interactives",
     "profile_journey": "Notre Parcours",
     "profile_journey_desc": "Découvrez notre expérience et notre progression professionnelle",
+    "governance": "AI Governance",
+    "governance_desc": "Suivre notre spécialisation en GRC et gouvernance de l'IA",
     "profile_about": "Notre Approche",
     "profile_about_desc": "En savoir plus sur nos compétences et notre vision",
     "about": "Notre Expertise",
@@ -347,6 +349,7 @@
       "application": "Application web ou mobile sur mesure",
       "donnees": "Structuration et analyse de données",
       "diagnostic": "Diagnostic de transformation digitale",
+      "gouvernance_ia": "Gouvernance de l'IA et gestion des risques",
       "autre": "Autre demande"
     },
     "errors": {
@@ -364,6 +367,50 @@
     "again": "Écrire un autre message",
     "direct_title": "Nous contacter directement",
     "address": "Adresse"
+  },
+  "governance": {
+    "badge": "GRC et gouvernance de l'IA",
+    "title1": "Utiliser l'IA,",
+    "title2": "en maîtriser les risques",
+    "desc": "Une spécialisation que nous développons : appliquer à l'intelligence artificielle la rigueur de la gouvernance, de la gestion des risques et de la conformité (GRC).",
+    "why_title": "De l'analyse du risque à la gouvernance de l'IA",
+    "why_1": "Notre parcours a commencé dans la banque, par l'analyse des crédits et la gestion des risques. Il s'est poursuivi dans la data, puis dans la conception d'applications qui intègrent l'IA, comme CreditFlow pour l'évaluation des dossiers de crédit.",
+    "why_2": "Quand une IA participe à une décision, il faut savoir sur quelles données elle s'appuie, qui la contrôle et qui en répond. C'est ce qui nous conduit vers la gouvernance et la sécurité de l'IA.",
+    "why_goal": "Un outil d'IA mérite la même exigence qu'un dossier de crédit : des données vérifiées, un risque évalué, un responsable identifié.",
+    "articles_title": "Nos articles",
+    "articles_desc": "Une série publiée sur LinkedIn, au fil de cette spécialisation.",
+    "article_fr": "Article LinkedIn",
+    "article_en": "Article LinkedIn, en anglais",
+    "article_read": "Lire l'article sur LinkedIn",
+    "themes_title": "Les questions à se poser",
+    "themes_desc": "Quatre points de départ pour une organisation qui utilise déjà l'IA ou s'y prépare.",
+    "themes": {
+      "inventory": {
+        "title": "Où l'IA est-elle utilisée ?",
+        "desc": "Recenser les outils, leurs usages et les équipes concernées, y compris ceux adoptés sans validation."
+      },
+      "risk": {
+        "title": "Que se passe-t-il si elle se trompe ?",
+        "desc": "Évaluer les conséquences pour les clients, les équipes et l'organisation, puis classer les priorités."
+      },
+      "data": {
+        "title": "Quelles données lui confie-t-on ?",
+        "desc": "Vérifier la qualité, la confidentialité et l'origine des données utilisées."
+      },
+      "human": {
+        "title": "Qui garde la main ?",
+        "desc": "Désigner un responsable, prévoir un contrôle humain et conserver la trace des décisions."
+      }
+    },
+    "frameworks_title": "Les cadres de référence",
+    "frameworks": {
+      "nist": "Cadre américain, d'application volontaire, organisé en quatre fonctions : gouverner, cartographier, mesurer et gérer les risques liés à l'IA. Sa version 2.0, renommée SI RMF, est en projet.",
+      "iso": "Norme internationale qui fixe les exigences d'un système de management de l'IA dans une organisation.",
+      "euai": "Règlement européen qui encadre les systèmes d'IA selon leur niveau de risque."
+    },
+    "cta_title": "La gouvernance de l'IA vous concerne aussi ?",
+    "cta_desc": "Partagez vos questions ou votre expérience : elles nourriront les prochains articles.",
+    "cta_btn": "Échanger sur le sujet"
   },
   "notFound": {
     "badge": "Erreur 404",

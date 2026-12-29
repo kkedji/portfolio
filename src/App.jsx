@@ -11,6 +11,7 @@ const About = lazy(() => import('./pages/About'));
 const Journey = lazy(() => import('./pages/Journey'));
 const Realisations = lazy(() => import('./pages/Realisations'));
 const Contact = lazy(() => import('./pages/Contact'));
+const AiGovernance = lazy(() => import('./pages/AiGovernance'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 function App() {
@@ -26,6 +27,7 @@ function App() {
               <Route path="/realisations" element={<Realisations />} />
               <Route path="/about" element={<About />} />
               <Route path="/parcours" element={<Journey />} />
+              <Route path="/ai-governance" element={<AiGovernance />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="*" element={<NotFound />} />
             </Routes>

@@ -63,6 +63,7 @@ export default function Footer() {
               links={[
                 { text: t('header.profile_about'), href: '/about' },
                 { text: t('header.profile_journey'), href: '/parcours' },
+                { text: t('header.governance'), href: '/ai-governance' },
               ]}
             />
             <LinkColumn
